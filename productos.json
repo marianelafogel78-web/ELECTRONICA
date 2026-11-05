@@ -343,10 +343,11 @@
   {
     "id": 96,
     "nombre": "AURICULARES INALAMBRICOS TIME AU-17017",
-    "precio": 7150,
+    "precio": 7910,
     "foto": "https://i.postimg.cc/t4wfgb80/AURI.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false
+    "suspendido": true,
+    "fechaIngreso": 1793914586252
   },
   {
     "id": 97,
@@ -1293,7 +1294,7 @@
     "precio": 6990,
     "foto": "https://i.postimg.cc/Y9Kqj5Hm/auribt.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1791562020559
   },
   {
@@ -1410,7 +1411,7 @@
     "precio": 1150,
     "foto": "https://i.postimg.cc/QMw99HzD/parche.png",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 1772715449206,
@@ -2192,7 +2193,7 @@
     "precio": 10090,
     "foto": "https://i.postimg.cc/zB3bpYR9/MM.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1788463168596
   },
   {
@@ -2300,7 +2301,7 @@
     "precio": 2100,
     "foto": "https://i.postimg.cc/q7LygfsT/CC.jpg",
     "categoria": "CABLES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1780010126159
   },
   {
@@ -2453,7 +2454,7 @@
     "precio": 6550,
     "foto": "https://i.postimg.cc/DyKq3Wtm/des2.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1781216168448
   },
   {
@@ -2759,7 +2760,7 @@
     "precio": 1950,
     "foto": "https://i.postimg.cc/CLxH2cRz/CAR.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1783015643493
   },
   {
@@ -2858,7 +2859,7 @@
     "precio": 6450,
     "foto": "https://i.postimg.cc/XN2V2dGW/10255.webp",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1785370665157
   },
   {
@@ -2885,7 +2886,7 @@
     "precio": 1490,
     "foto": "https://i.postimg.cc/wT1y1rKx/96319.jpg",
     "categoria": "CABLES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1785370798493
   },
   {
@@ -3560,7 +3561,7 @@
     "precio": 14560,
     "foto": "https://i.postimg.cc/fbfn1tM8/PP2.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1787857928595
   },
   {
@@ -3580,15 +3581,6 @@
     "categoria": "CARGADORES",
     "suspendido": false,
     "fechaIngreso": 1788462343370
-  },
-  {
-    "id": 1788462514313,
-    "nombre": "CARGADOR TIPO C HYTOSHY 125W ",
-    "precio": 8190,
-    "foto": "https://i.postimg.cc/BQNSyG4J/ll.jpg",
-    "categoria": "CARGADORES",
-    "suspendido": true,
-    "fechaIngreso": 1788462514313
   },
   {
     "id": 1788462605936,
@@ -3958,15 +3950,6 @@
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
     "fechaIngreso": 1790612976995
-  },
-  {
-    "id": 1791562203276,
-    "nombre": "AURICULAR INALAMBRICO ULTRAPODS",
-    "precio": 6190,
-    "foto": "https://i.postimg.cc/L5F1JM3V/aa.jpg",
-    "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false,
-    "fechaIngreso": 1791562203276
   },
   {
     "id": 1791562318036,
