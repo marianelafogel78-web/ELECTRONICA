@@ -128,7 +128,7 @@
   {
     "id": 35,
     "nombre": "CABLE AUXILIAR 1,5M BOLSA",
-    "precio": 1125,
+    "precio": 1380,
     "foto": "https://i.postimg.cc/Mphrk22Q/Whats-App-Image-2025-09-10-at-20-57-07-1.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -137,10 +137,11 @@
   {
     "id": 37,
     "nombre": "CABLE AUXILIAR 3M",
-    "precio": 1365,
+    "precio": 1740,
     "foto": "https://i.postimg.cc/K8SLVVP1/Captura-de-pantalla-2025-09-11-200114.png",
     "categoria": "CABLES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1794514877775
   },
   {
     "id": 38,
@@ -213,10 +214,11 @@
   {
     "id": 47,
     "nombre": "PARLANTE 3´ GTS2166",
-    "precio": 7280,
+    "precio": 7980,
     "foto": "https://i.postimg.cc/9fVbJ69C/PARLAN.png",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1794515194043
   },
   {
     "id": 49,
@@ -1469,7 +1471,7 @@
     "precio": 1396,
     "foto": "https://i.postimg.cc/fTn0wSMm/CAB.png",
     "categoria": "CABLES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1780771316279
   },
   {
@@ -2007,9 +2009,9 @@
   {
     "id": 1778543221003,
     "nombre": "TENDER DE ROPA PARA PARED EXTENSIBLE 12M",
-    "precio": 15680,
+    "precio": 16650,
     "foto": "https://i.postimg.cc/yxqr7S1V/TR.jpg",
-    "categoria": "ORDEN Y LIMPIEZA",
+    "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1792195081786
   },
@@ -2301,7 +2303,7 @@
     "precio": 2100,
     "foto": "https://i.postimg.cc/q7LygfsT/CC.jpg",
     "categoria": "CABLES",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1780010126159
   },
   {
@@ -2310,7 +2312,7 @@
     "precio": 1750,
     "foto": "https://i.postimg.cc/ZRnBRWYx/CC.webp",
     "categoria": "CABLES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1780010282060
   },
   {
@@ -4123,15 +4125,6 @@
     "fechaIngreso": 1792192498757
   },
   {
-    "id": 1792192583025,
-    "nombre": "BOLSO MATERNAL PAÑALERO",
-    "precio": 11620,
-    "foto": "https://i.postimg.cc/HkG11PJX/a6.jpg",
-    "categoria": "VARIOS",
-    "suspendido": false,
-    "fechaIngreso": 1792192583025
-  },
-  {
     "id": 1792192825472,
     "nombre": "ALARMA CON SENSOR P/VENTANA Y PUERTAS",
     "precio": 2700,
@@ -4310,5 +4303,23 @@
     "categoria": "CARGADORES",
     "suspendido": false,
     "fechaIngreso": 1793464521449
+  },
+  {
+    "id": 1794515780231,
+    "nombre": "AURICULAR TIPO C 15 PRO",
+    "precio": 3970,
+    "foto": "https://i.postimg.cc/130FFKn0/ER-2.jpg",
+    "categoria": "AURICULARES C/CABLE",
+    "suspendido": false,
+    "fechaIngreso": 1794515780231
+  },
+  {
+    "id": 1794515853351,
+    "nombre": "SET CUCHILLA CON LIMA",
+    "precio": 6790,
+    "foto": "https://i.postimg.cc/gcwNZfYr/JP9020W.jpg",
+    "categoria": "COCINA",
+    "suspendido": false,
+    "fechaIngreso": 1794515853351
   }
 ]
