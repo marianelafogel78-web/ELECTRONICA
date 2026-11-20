@@ -2,7 +2,7 @@
   {
     "id": 4,
     "nombre": "CARGADOR RAPIDO TIPO C ROYALCELL 5.0A",
-    "precio": 4350,
+    "precio": 4600,
     "foto": "https://i.postimg.cc/PxSyymsB/cargador5A.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -23,14 +23,6 @@
     "foto": "https://i.postimg.cc/KztWhgND/SM-27.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
-  },
-  {
-    "id": 12,
-    "nombre": "CARGADOR DE AUTO CARGA RAPIDA 3.1 A",
-    "precio": 3150,
-    "foto": "https://i.postimg.cc/Wz956m8S/CAR-53004.jpg",
-    "categoria": "CARGADORES",
-    "suspendido": true
   },
   {
     "id": 18,
@@ -86,7 +78,7 @@
   {
     "id": 29,
     "nombre": "CABLE M. TIPO C DATOS 3.1A",
-    "precio": 1470,
+    "precio": 1680,
     "foto": "https://i.postimg.cc/MpBny6Kj/CAB-41002.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -214,7 +206,7 @@
   {
     "id": 47,
     "nombre": "PARLANTE 3´ GTS2166",
-    "precio": 7980,
+    "precio": 8980,
     "foto": "https://i.postimg.cc/9fVbJ69C/PARLAN.png",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -231,10 +223,11 @@
   {
     "id": 56,
     "nombre": "PARLANTE BT CON LUZ 1 MICROFONO",
-    "precio": 10280,
+    "precio": 11280,
     "foto": "https://i.postimg.cc/fTzGgrMb/K18.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138612832
   },
   {
     "id": 66,
@@ -348,13 +341,13 @@
     "precio": 7910,
     "foto": "https://i.postimg.cc/t4wfgb80/AURI.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1793914586252
   },
   {
     "id": 97,
     "nombre": "AURICULARES INALAMBLICOS I12",
-    "precio": 5600,
+    "precio": 5880,
     "foto": "https://i.postimg.cc/Dz2ywGd4/AU-17002.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -732,7 +725,7 @@
   {
     "id": 179,
     "nombre": "TIRA LED 28X35 RGB 5M LED TIME",
-    "precio": 6690,
+    "precio": 6790,
     "foto": "https://i.postimg.cc/XvzxCszX/LED-83108.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -768,7 +761,7 @@
     "precio": 3750,
     "foto": "https://i.postimg.cc/VkTSshgf/1808.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 185,
@@ -841,15 +834,16 @@
   {
     "id": 194,
     "nombre": "CANDADO LINGA PARA BICI/MOTO",
-    "precio": 5040,
-    "foto": "https://i.postimg.cc/5yvnmFYF/lingamoto.jpg",
+    "precio": 4500,
+    "foto": "https://i.postimg.cc/zX42zDBR/UP-99.png",
     "categoria": "CANDADOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795135747046
   },
   {
     "id": 195,
     "nombre": "LLAVE T SET 24 PIEZAS",
-    "precio": 3350,
+    "precio": 3570,
     "foto": "https://i.postimg.cc/G2BxhfZd/TS-024.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -1111,10 +1105,11 @@
   {
     "id": 253,
     "nombre": "AURICULAR S10+ SAMSUNG",
-    "precio": 1900,
+    "precio": 2100,
     "foto": "https://i.postimg.cc/02LNbfTq/Whats-App-Image-2025-09-10-at-20-57-09-3.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795136922990
   },
   {
     "id": 254,
@@ -1160,10 +1155,11 @@
   {
     "id": 271,
     "nombre": "CABLE TIPO C 3.1 BOLSA",
-    "precio": 1105,
+    "precio": 1120,
     "foto": "https://i.postimg.cc/SQLWJLvx/cabletipoc.jpg",
     "categoria": "CABLES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795135513016
   },
   {
     "id": 272,
@@ -1208,14 +1204,6 @@
     "suspendido": false
   },
   {
-    "id": 282,
-    "nombre": "AURICULAR M-LIBRES TIME AU-11018",
-    "precio": 1345,
-    "foto": "https://i.postimg.cc/KYxWzPsm/aurirb.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": true
-  },
-  {
     "id": 285,
     "nombre": "CINTA DE TEFLON 12MM 10M",
     "precio": 1390,
@@ -1239,14 +1227,6 @@
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
     "fechaIngreso": 1790602759862
-  },
-  {
-    "id": 288,
-    "nombre": "MANGUERA EXPANDIBLE 100FT 30M",
-    "precio": 21000,
-    "foto": "https://i.postimg.cc/P5fzcSC0/manguera.jpg",
-    "categoria": "HERRAMIENTAS",
-    "suspendido": true
   },
   {
     "id": 289,
@@ -1296,7 +1276,7 @@
     "precio": 6990,
     "foto": "https://i.postimg.cc/Y9Kqj5Hm/auribt.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1791562020559
   },
   {
@@ -1402,10 +1382,11 @@
   {
     "id": 325,
     "nombre": "CARGADOR MICRO 5.0A 2USB C.RAPIDA LEGATUS",
-    "precio": 4245,
+    "precio": 4500,
     "foto": "https://i.postimg.cc/PqX8JR4M/Captura-de-pantalla-2026-01-31-143511.png",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795136758543
   },
   {
     "id": 327,
@@ -1413,7 +1394,7 @@
     "precio": 1150,
     "foto": "https://i.postimg.cc/QMw99HzD/parche.png",
     "categoria": "HERRAMIENTAS",
-    "suspendido": true
+    "suspendido": false
   },
   {
     "id": 1772715449206,
@@ -1459,7 +1440,7 @@
   {
     "id": 1773350853912,
     "nombre": "CARGADOR LIGHTNING ROYALCELL",
-    "precio": 4450,
+    "precio": 4600,
     "foto": "https://i.postimg.cc/sXBhf5GK/CARGA.png",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -1486,10 +1467,11 @@
   {
     "id": 1774041520872,
     "nombre": "PARLANTE 3PLG BLUETOOHT/FM/MP3",
-    "precio": 5880,
+    "precio": 6880,
     "foto": "https://i.postimg.cc/gcSZQmhk/parlante3.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138421044
   },
   {
     "id": 1774041700222,
@@ -1571,7 +1553,7 @@
   {
     "id": 1775139313109,
     "nombre": "PARLANTE BT PORTATIL RESISTENTE AL AGUA",
-    "precio": 6990,
+    "precio": 7990,
     "foto": "https://i.postimg.cc/KcWkpDnT/PARLANTEBT.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -1611,14 +1593,6 @@
     "suspendido": false
   },
   {
-    "id": 1775596348751,
-    "nombre": "LINGA SUJETA CARGA 4,5M 150K",
-    "precio": 6820,
-    "foto": "https://i.postimg.cc/pdhBg9Bc/linga.jpg",
-    "categoria": "HERRAMIENTAS",
-    "suspendido": true
-  },
-  {
     "id": 1776197680330,
     "nombre": "CARGADOR SAMSUMG 45W",
     "precio": 5870,
@@ -1647,10 +1621,11 @@
   {
     "id": 1776455777520,
     "nombre": "PARLANTE 3PLG BT C/M",
-    "precio": 7140,
+    "precio": 7900,
     "foto": "https://i.postimg.cc/RV6WkwGR/GTS-1867.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138477589
   },
   {
     "id": 1776455897997,
@@ -1706,15 +1681,16 @@
   {
     "id": 1776808829345,
     "nombre": "PARLANTE 3PLG SOLO NEGRO GTS-2288",
-    "precio": 5880,
+    "precio": 6880,
     "foto": "https://i.postimg.cc/C5yXZPBL/PARL.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138497205
   },
   {
     "id": 1776808892145,
     "nombre": "LINTERNA CON PARLANTE MP3",
-    "precio": 7420,
+    "precio": 8420,
     "foto": "https://i.postimg.cc/43DBwKfg/PARLINT.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -1723,18 +1699,20 @@
   {
     "id": 1776808978080,
     "nombre": "PARLANTE BLUETOOTH",
-    "precio": 8680,
+    "precio": 9680,
     "foto": "https://i.postimg.cc/Twxnpn2T/GTS-1679.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138513740
   },
   {
     "id": 1776809046151,
     "nombre": "PARLANTE BT LUZ",
-    "precio": 6720,
+    "precio": 7900,
     "foto": "https://i.postimg.cc/tJwTVHds/GTS-1732.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138563364
   },
   {
     "id": 1776809398188,
@@ -1773,10 +1751,11 @@
   {
     "id": 1777121582463,
     "nombre": "MAQUINA DE SOLDAR 40W",
-    "precio": 2470,
+    "precio": 2990,
     "foto": "https://i.postimg.cc/t4fY1096/74BTYP.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": true
+    "suspendido": false,
+    "fechaIngreso": 1795136113754
   },
   {
     "id": 1777122731892,
@@ -1789,18 +1768,11 @@
   {
     "id": 1777122862432,
     "nombre": "PARLANTE BT MINI ASTRONAUTA",
-    "precio": 5890,
+    "precio": 6890,
     "foto": "https://i.postimg.cc/Jz2CMMMk/GTS-2097.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
-  },
-  {
-    "id": 1777123309353,
-    "nombre": "ANAFE ELECTRICO 1 HORNALLA",
-    "precio": 14700,
-    "foto": "https://i.postimg.cc/d1Xhyz2R/ANAFE1.jpg",
-    "categoria": "HOGAR",
-    "suspendido": true
+    "suspendido": false,
+    "fechaIngreso": 1795138268606
   },
   {
     "id": 1777125280505,
@@ -1874,14 +1846,6 @@
     "foto": "https://i.postimg.cc/nccgwb5b/USBIBEK.jpg",
     "categoria": "FUENTES DE CARGA/ADAPTADORES",
     "suspendido": false
-  },
-  {
-    "id": 1777735686583,
-    "nombre": "AURICULAR M/LIBRES TIME 11021",
-    "precio": 1323,
-    "foto": "https://i.postimg.cc/jSfpy6mQ/AUR.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": true
   },
   {
     "id": 1777737286896,
@@ -1966,14 +1930,6 @@
     "suspendido": false
   },
   {
-    "id": 1777938423671,
-    "nombre": " CADENA PARA MOTO CON CONDADO",
-    "precio": 4690,
-    "foto": "https://i.postimg.cc/59Znc6D6/CANL.jpg",
-    "categoria": "CANDADOS",
-    "suspendido": true
-  },
-  {
     "id": 1777938554781,
     "nombre": "CANDADO U 1.150KG",
     "precio": 7000,
@@ -2022,14 +1978,6 @@
     "foto": "https://i.postimg.cc/Wz9TnjTF/TT.jpg",
     "categoria": "HOGAR",
     "suspendido": false
-  },
-  {
-    "id": 1778882060471,
-    "nombre": "AURICULAR M-LIBRES TIME AU-11022",
-    "precio": 1337,
-    "foto": "https://i.postimg.cc/VvmY0vWX/a11022.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": true
   },
   {
     "id": 1778884771450,
@@ -2100,18 +2048,20 @@
   {
     "id": 1779319834774,
     "nombre": "PARLANTE BT PORTATIL TAMBOR",
-    "precio": 6930,
+    "precio": 7900,
     "foto": "https://i.postimg.cc/RhMDHqH6/pp.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138591928
   },
   {
     "id": 1779319904903,
     "nombre": "PARLANTE 3PLG C/ LUZ BLUETOOTH/FM/MP",
-    "precio": 6300,
+    "precio": 7900,
     "foto": "https://i.postimg.cc/y8wpTLRs/pp.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795138755095
   },
   {
     "id": 1779320348903,
@@ -2253,27 +2203,9 @@
     "fechaIngreso": 1779990936145
   },
   {
-    "id": 1779991022033,
-    "nombre": "AURICULAR JBL TUNE 520",
-    "precio": 18800,
-    "foto": "https://i.postimg.cc/fL7KDDmv/CC.webp",
-    "categoria": "AURICULARES VINCHA",
-    "suspendido": false,
-    "fechaIngreso": 1779991022033
-  },
-  {
-    "id": 1779991263589,
-    "nombre": "AURICULAR ROYALCELL ",
-    "precio": 1480,
-    "foto": "https://i.postimg.cc/WbqdkSfj/CC.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": true,
-    "fechaIngreso": 1779991263589
-  },
-  {
     "id": 1779991682258,
-    "nombre": "CABLE  TIPO C ENGOMADO ",
-    "precio": 1570,
+    "nombre": "CABLE LIGHTINING ENGOMADO LEGATUS 5A",
+    "precio": 1790,
     "foto": "https://i.postimg.cc/ryQHrNRQ/CC.webp",
     "categoria": "CABLES",
     "suspendido": false,
@@ -2291,7 +2223,7 @@
   {
     "id": 1779992396455,
     "nombre": "CARGADOR DE AUTO Y TRANSMISOR  FM 3.1A",
-    "precio": 3750,
+    "precio": 4400,
     "foto": "https://i.postimg.cc/FH3QtCTt/CC.webp",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2300,10 +2232,10 @@
   {
     "id": 1780010126159,
     "nombre": "IPHONE CABLE ENGOMADO  20W AITECH",
-    "precio": 2100,
+    "precio": 2240,
     "foto": "https://i.postimg.cc/q7LygfsT/CC.jpg",
     "categoria": "CABLES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1780010126159
   },
   {
@@ -2321,7 +2253,7 @@
     "precio": 3590,
     "foto": "https://i.postimg.cc/fTncHvTP/CC.webp",
     "categoria": "CARGADORES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1780010533938
   },
   {
@@ -2456,7 +2388,7 @@
     "precio": 6550,
     "foto": "https://i.postimg.cc/DyKq3Wtm/des2.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1781216168448
   },
   {
@@ -2663,7 +2595,7 @@
     "precio": 9185,
     "foto": "https://i.postimg.cc/k4Tfpzvr/ZT.jpg",
     "categoria": "HOGAR",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1783014378214
   },
   {
@@ -2687,7 +2619,7 @@
   {
     "id": 1783014662292,
     "nombre": "LINTERNA LED COB WORK EMERGENCIA CARGA SOLAR Y USB",
-    "precio": 8220,
+    "precio": 8400,
     "foto": "https://i.postimg.cc/vZT6fSrr/LCOB.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2705,7 +2637,7 @@
   {
     "id": 1783014892258,
     "nombre": "PARLANTE 3 PLG SKULL POPART",
-    "precio": 8190,
+    "precio": 8990,
     "foto": "https://i.postimg.cc/d3ttqkCd/AYV0416.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -2755,15 +2687,6 @@
     "categoria": "VARIOS",
     "suspendido": false,
     "fechaIngreso": 1783015534038
-  },
-  {
-    "id": 1783015643493,
-    "nombre": "CARGADOR DE AUTO 2US",
-    "precio": 1950,
-    "foto": "https://i.postimg.cc/CLxH2cRz/CAR.jpg",
-    "categoria": "CARGADORES",
-    "suspendido": true,
-    "fechaIngreso": 1783015643493
   },
   {
     "id": 1783026948323,
@@ -2849,7 +2772,7 @@
   {
     "id": 1783549116581,
     "nombre": "CARGADOR LIGHTNING 5.0A LEGATUS",
-    "precio": 4350,
+    "precio": 4600,
     "foto": "https://i.postimg.cc/pryJrXL2/CL.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2861,7 +2784,7 @@
     "precio": 6450,
     "foto": "https://i.postimg.cc/XN2V2dGW/10255.webp",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1785370665157
   },
   {
@@ -2883,18 +2806,9 @@
     "fechaIngreso": 1785370750500
   },
   {
-    "id": 1785370798493,
-    "nombre": "CABLE ENGOMADO 240 W",
-    "precio": 1490,
-    "foto": "https://i.postimg.cc/wT1y1rKx/96319.jpg",
-    "categoria": "CABLES",
-    "suspendido": true,
-    "fechaIngreso": 1785370798493
-  },
-  {
     "id": 1785370835918,
     "nombre": "CABEZAL A-C 66W",
-    "precio": 5100,
+    "precio": 5300,
     "foto": "https://i.postimg.cc/44WY35js/96332.png",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2903,7 +2817,7 @@
   {
     "id": 1785370898350,
     "nombre": "CARGADOR DE AUTO 4.5 W C/USB TRANSPARENTE ILUMINADO",
-    "precio": 4380,
+    "precio": 4650,
     "foto": "https://i.postimg.cc/y6tFVLRs/CE.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2993,10 +2907,10 @@
   {
     "id": 1785371406374,
     "nombre": "LINTERNA LASER 3 EN 1",
-    "precio": 1300,
+    "precio": 1600,
     "foto": "https://i.postimg.cc/yNKzLKwp/pp23.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1785371406374
   },
   {
@@ -3164,7 +3078,7 @@
   {
     "id": 1785432822573,
     "nombre": "MINI PARLANTE CAPSULA BT/TF/USB",
-    "precio": 9100,
+    "precio": 9900,
     "foto": "https://i.postimg.cc/wvwhcKSw/AYV0344.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -3173,7 +3087,7 @@
   {
     "id": 1785432874886,
     "nombre": "PARLANTE MINI BLUETOOTH C/LUZ COLORES",
-    "precio": 5900,
+    "precio": 6900,
     "foto": "https://i.postimg.cc/rpJWMXFx/L59.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -3297,18 +3211,9 @@
     "fechaIngreso": 1786283527828
   },
   {
-    "id": 1786401346138,
-    "nombre": "AURICULARES EXTRA BASS VINCHA MANOS LIBRES",
-    "precio": 6300,
-    "foto": "https://i.postimg.cc/NFpR1qsx/aau.jpg",
-    "categoria": "AURICULARES VINCHA",
-    "suspendido": false,
-    "fechaIngreso": 1786401346138
-  },
-  {
     "id": 1786402860087,
     "nombre": "CARGADOR TIPO C 5A LEGATUS",
-    "precio": 4350,
+    "precio": 4600,
     "foto": "https://i.postimg.cc/VkxmWKNf/cl.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3344,7 +3249,7 @@
   {
     "id": 1787318529427,
     "nombre": "LINTERMA 7 LED RECARGABLE",
-    "precio": 5650,
+    "precio": 5900,
     "foto": "https://i.postimg.cc/wMsL9TXW/LY-825-A.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3518,7 +3423,7 @@
     "precio": 910,
     "foto": "https://i.postimg.cc/DZ4kCCpD/LLL.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1787855829406
   },
   {
@@ -3542,7 +3447,7 @@
   {
     "id": 1787857364955,
     "nombre": "PARLANTE RUEDA",
-    "precio": 10920,
+    "precio": 11920,
     "foto": "https://i.postimg.cc/1X6KY6Qc/PR.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -3614,7 +3519,7 @@
   {
     "id": 1788463333963,
     "nombre": "PARLANTE MINI 2 PLG",
-    "precio": 6450,
+    "precio": 7450,
     "foto": "https://i.postimg.cc/3rctRRXv/yy.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -3623,7 +3528,7 @@
   {
     "id": 1788463469497,
     "nombre": "RADIO PARLANTE FM C/PANEL SOLAR",
-    "precio": 6870,
+    "precio": 7870,
     "foto": "https://i.postimg.cc/250K7xZG/yy.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -3731,7 +3636,7 @@
   {
     "id": 1788959536727,
     "nombre": "CARGADOR IBEK 4.8 TC 2 USB",
-    "precio": 4560,
+    "precio": 4900,
     "foto": "https://i.postimg.cc/bJ5LYz9t/aa.webp",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3803,7 +3708,7 @@
   {
     "id": 1789780056209,
     "nombre": "MINI PARLANTE BASS WIRELESS",
-    "precio": 11200,
+    "precio": 12200,
     "foto": "https://i.postimg.cc/WpxjNDC2/aa8.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -3884,7 +3789,7 @@
   {
     "id": 1790609326175,
     "nombre": "AURICULAR BT M27",
-    "precio": 6900,
+    "precio": 8370,
     "foto": "https://i.postimg.cc/9QKr4bd3/m27.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -3902,7 +3807,7 @@
   {
     "id": 1790609533916,
     "nombre": "AURICULAR BT M19",
-    "precio": 6200,
+    "precio": 7800,
     "foto": "https://i.postimg.cc/nrjWLHps/m19.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -4163,7 +4068,7 @@
   {
     "id": 1792884757639,
     "nombre": "MICROFONO CON CABLE",
-    "precio": 4680,
+    "precio": 4890,
     "foto": "https://i.postimg.cc/MHcKR8cV/mm.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -4262,7 +4167,7 @@
   {
     "id": 1793464038893,
     "nombre": "PARLANTE BT C/LUZ CHICO 3PLG GTS-1360",
-    "precio": 7400,
+    "precio": 8400,
     "foto": "https://i.postimg.cc/259Nyc62/aa9.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -4321,5 +4226,59 @@
     "categoria": "COCINA",
     "suspendido": false,
     "fechaIngreso": 1794515853351
+  },
+  {
+    "id": 1795136438980,
+    "nombre": "VASO TERMICO CON MANIJA 900ML",
+    "precio": 14000,
+    "foto": "https://i.postimg.cc/hP08wSmB/LD-01.jpg",
+    "categoria": "TERMOS Y VASOS",
+    "suspendido": false,
+    "fechaIngreso": 1795136438980
+  },
+  {
+    "id": 1795136577632,
+    "nombre": "PARLANTE BT 4X2 CON LUZ BT/FM/MP3",
+    "precio": 18060,
+    "foto": "https://i.postimg.cc/9fw7WVDD/GTS-2163.jpg",
+    "categoria": "PARLANTES Y MICROFONOS",
+    "suspendido": false,
+    "fechaIngreso": 1795136577632
+  },
+  {
+    "id": 1795137177971,
+    "nombre": "RADIO CON PANEL SOLAR RGB",
+    "precio": 23660,
+    "foto": "https://i.postimg.cc/cH52fRxd/KTF-2209.jpg",
+    "categoria": "PARLANTES Y MICROFONOS",
+    "suspendido": false,
+    "fechaIngreso": 1795137177971
+  },
+  {
+    "id": 1795137260741,
+    "nombre": "PIZARRA LED 20 X30 ACRILICA",
+    "precio": 8500,
+    "foto": "https://i.postimg.cc/JhTMdBrb/LED-83097.jpg",
+    "categoria": "NIÑOS",
+    "suspendido": false,
+    "fechaIngreso": 1795137260741
+  },
+  {
+    "id": 1795137417380,
+    "nombre": "LAMPARA VELADOR 3 TONOS LED TACTIL",
+    "precio": 10500,
+    "foto": "https://i.postimg.cc/Xq9M3ZWb/KM-4383A.jpg",
+    "categoria": "ILUMINACION",
+    "suspendido": false,
+    "fechaIngreso": 1795137417380
+  },
+  {
+    "id": 1795137702309,
+    "nombre": "CARGADOR TIME 3.1 TIPO C 2USB",
+    "precio": 3390,
+    "foto": "https://i.postimg.cc/8CvmZLBK/TMCC818.jpg",
+    "categoria": "CARGADORES",
+    "suspendido": false,
+    "fechaIngreso": 1795137702309
   }
 ]
