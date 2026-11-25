@@ -756,14 +756,6 @@
     "suspendido": false
   },
   {
-    "id": 184,
-    "nombre": "CINTA AISLADORA X 10 UNIDADES",
-    "precio": 3750,
-    "foto": "https://i.postimg.cc/VkTSshgf/1808.jpg",
-    "categoria": "HERRAMIENTAS",
-    "suspendido": true
-  },
-  {
     "id": 185,
     "nombre": "CINTA METRICA 3M ",
     "precio": 1920,
@@ -887,7 +879,7 @@
   {
     "id": 203,
     "nombre": "JOYSTICK PS 2",
-    "precio": 8375,
+    "precio": 9480,
     "foto": "https://i.postimg.cc/JhNH1JgQ/Whats-App-Image-2025-09-10-at-20-57-10-3.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -899,7 +891,7 @@
     "precio": 22850,
     "foto": "https://i.postimg.cc/133Wtd9T/12098.jpg",
     "categoria": "TECNOLOGIA",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1779931837341
   },
   {
@@ -914,7 +906,7 @@
   {
     "id": 207,
     "nombre": "TECLADO MINI KEYBOARD",
-    "precio": 6999,
+    "precio": 8900,
     "foto": "https://i.postimg.cc/qvHXBzvD/KY800.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -1007,14 +999,6 @@
     "nombre": "LUZ DE SELFIE",
     "precio": 5320,
     "foto": "https://i.postimg.cc/C1FXdwwk/LED-83001.jpg",
-    "categoria": "TECNOLOGIA",
-    "suspendido": false
-  },
-  {
-    "id": 224,
-    "nombre": "REPETIDOR WIFI H300M BN0197",
-    "precio": 11970,
-    "foto": "https://i.postimg.cc/63Mj3S6Q/600M.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false
   },
@@ -1488,7 +1472,7 @@
     "precio": 6440,
     "foto": "https://i.postimg.cc/90bxVNCc/humi.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 1774045710048,
@@ -1654,14 +1638,6 @@
     "suspendido": false
   },
   {
-    "id": 1776725587989,
-    "nombre": "BOTELLA INFANTIL ",
-    "precio": 14700,
-    "foto": "https://i.postimg.cc/yNVS6KTx/vaso.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": false
-  },
-  {
     "id": 1776725767331,
     "nombre": "GUANTE SPORT FRIO POLAR",
     "precio": 2500,
@@ -1713,15 +1689,6 @@
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
     "fechaIngreso": 1795138563364
-  },
-  {
-    "id": 1776809398188,
-    "nombre": "JOYSTICK CELL,PC Y PS3",
-    "precio": 16100,
-    "foto": "https://i.postimg.cc/PqCdY7x0/6648-50.jpg",
-    "categoria": "TECNOLOGIA",
-    "suspendido": false,
-    "fechaIngreso": 1779931823101
   },
   {
     "id": 1776810445731,
@@ -2001,7 +1968,7 @@
     "precio": 1750,
     "foto": "https://i.postimg.cc/q7td8tKv/Ce.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 1779108284910,
@@ -2159,8 +2126,8 @@
   },
   {
     "id": 1779932514553,
-    "nombre": "JOYSTICK PS3 SIN MARCA",
-    "precio": 10850,
+    "nombre": "JOYSTICK PS3 SPNY",
+    "precio": 14730,
     "foto": "https://i.postimg.cc/ydtrfbfS/JT3.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2169,7 +2136,7 @@
   {
     "id": 1779932617442,
     "nombre": "JOYSTICK PS4 SONY",
-    "precio": 23900,
+    "precio": 25990,
     "foto": "https://i.postimg.cc/dVsZftTP/jt.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2246,15 +2213,6 @@
     "categoria": "CABLES",
     "suspendido": true,
     "fechaIngreso": 1780010282060
-  },
-  {
-    "id": 1780010533938,
-    "nombre": "CARGADOR DE AUTO TIPO C 4.8  ROYALCELL",
-    "precio": 3590,
-    "foto": "https://i.postimg.cc/fTncHvTP/CC.webp",
-    "categoria": "CARGADORES",
-    "suspendido": true,
-    "fechaIngreso": 1780010533938
   },
   {
     "id": 1780169230083,
@@ -2352,7 +2310,7 @@
     "precio": 8170,
     "foto": "https://i.postimg.cc/xjBfd8Mt/zz.jpg",
     "categoria": "ACCESORIOS P/ BELLEZA",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1780696186069
   },
   {
@@ -2379,7 +2337,7 @@
     "precio": 9452,
     "foto": "https://i.postimg.cc/XJpgqTgs/des.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1781216068771
   },
   {
@@ -2388,7 +2346,7 @@
     "precio": 6550,
     "foto": "https://i.postimg.cc/DyKq3Wtm/des2.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1781216168448
   },
   {
@@ -2462,15 +2420,6 @@
     "categoria": "FUENTES DE CARGA/ADAPTADORES",
     "suspendido": false,
     "fechaIngreso": 1781829922077
-  },
-  {
-    "id": 1781830098404,
-    "nombre": "PIZARRA LED 20 X30 ACRILICA COLORES NEON",
-    "precio": 9500,
-    "foto": "https://i.postimg.cc/Vshpjfs8/aa.jpg",
-    "categoria": "NIÑOS",
-    "suspendido": true,
-    "fechaIngreso": 1781830098404
   },
   {
     "id": 1781830176323,
@@ -2570,24 +2519,6 @@
     "categoria": "VARIOS",
     "suspendido": false,
     "fechaIngreso": 1782859499484
-  },
-  {
-    "id": 1783014248023,
-    "nombre": "BOTELLA ANTIDERRAME C/ SORBETE INCORPORADO",
-    "precio": 13900,
-    "foto": "https://i.postimg.cc/8C83R2tb/TH-27G.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": true,
-    "fechaIngreso": 1783014248023
-  },
-  {
-    "id": 1783014300031,
-    "nombre": "BOTELLA DEPORTIVA CON PARLANTE",
-    "precio": 9900,
-    "foto": "https://i.postimg.cc/KvRsdGWt/CH-M833.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": false,
-    "fechaIngreso": 1783014300031
   },
   {
     "id": 1783014378214,
@@ -2691,7 +2622,7 @@
   {
     "id": 1783026948323,
     "nombre": "ESTABILIZADOR C/ MICROFONO Y LUZ",
-    "precio": 15180,
+    "precio": 17180,
     "foto": "https://i.postimg.cc/vZbRC1JV/aa.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2766,7 +2697,7 @@
     "precio": 8380,
     "foto": "https://i.postimg.cc/HsZF6VyP/AI.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1783548886069
   },
   {
@@ -2932,15 +2863,6 @@
     "fechaIngreso": 1785371633367
   },
   {
-    "id": 1785371715639,
-    "nombre": "KIT DE ARMADO DE PULSERAS CON TANZA Y TIJERA ",
-    "precio": 6860,
-    "foto": "https://i.postimg.cc/XvrDKzJn/JJ.jpg",
-    "categoria": "NIÑOS",
-    "suspendido": true,
-    "fechaIngreso": 1785371715639
-  },
-  {
     "id": 1785371798215,
     "nombre": "NAIPES ESPALOLES",
     "precio": 1500,
@@ -2957,15 +2879,6 @@
     "categoria": "NIÑOS",
     "suspendido": true,
     "fechaIngreso": 1785371825295
-  },
-  {
-    "id": 1785371856224,
-    "nombre": "TABLERO DE AJEDREZ 3 EN 1",
-    "precio": 9100,
-    "foto": "https://i.postimg.cc/NGPB6yQP/TP9650.jpg",
-    "categoria": "NIÑOS",
-    "suspendido": true,
-    "fechaIngreso": 1785371856224
   },
   {
     "id": 1785371938751,
@@ -3112,15 +3025,6 @@
     "fechaIngreso": 1785605454511
   },
   {
-    "id": 1785605567284,
-    "nombre": "PIZARRA MAGICA 20X20 C/LUZ LED",
-    "precio": 7700,
-    "foto": "https://i.postimg.cc/rpNMytng/20.jpg",
-    "categoria": "NIÑOS",
-    "suspendido": true,
-    "fechaIngreso": 1785605567284
-  },
-  {
     "id": 1785605762319,
     "nombre": "MARCADORES 36PCS DOS PUNTAS",
     "precio": 6500,
@@ -3191,15 +3095,6 @@
     "categoria": "ACCESORIOS P/ BELLEZA",
     "suspendido": false,
     "fechaIngreso": 1786282797805
-  },
-  {
-    "id": 1786282912396,
-    "nombre": "KIT BIJOUTERIE ARMADO DE PULSERAS DIY",
-    "precio": 6060,
-    "foto": "https://i.postimg.cc/hvsDTrLT/diy.jpg",
-    "categoria": "NIÑOS",
-    "suspendido": true,
-    "fechaIngreso": 1786282912396
   },
   {
     "id": 1786283527828,
@@ -3319,24 +3214,6 @@
     "fechaIngreso": 1787319375629
   },
   {
-    "id": 1787319460365,
-    "nombre": "BOTELLA DE ACERO750M",
-    "precio": 8290,
-    "foto": "https://i.postimg.cc/hjJhFZgh/MELECH-215.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": false,
-    "fechaIngreso": 1787319460365
-  },
-  {
-    "id": 1787319520234,
-    "nombre": "BOTELLA PLEGABLE DEPORTIVA ",
-    "precio": 5990,
-    "foto": "https://i.postimg.cc/tJQqKX2D/BT-32.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": true,
-    "fechaIngreso": 1787319520234
-  },
-  {
     "id": 1787319586078,
     "nombre": "BOTELLA TERMICA 550ML DUAL",
     "precio": 15050,
@@ -3420,7 +3297,7 @@
   {
     "id": 1787855829406,
     "nombre": "LINTERNA LED A PILAS ENGOMADA CHICA",
-    "precio": 910,
+    "precio": 1800,
     "foto": "https://i.postimg.cc/DZ4kCCpD/LLL.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3555,10 +3432,10 @@
   {
     "id": 1788464326402,
     "nombre": "SOPLETE REGULABLE MULTIUSO GASTRONOMIA",
-    "precio": 6370,
+    "precio": 4900,
     "foto": "https://i.postimg.cc/43jF0xWV/FG915.jpg",
     "categoria": "COCINA",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1788464326402
   },
   {
@@ -3603,7 +3480,7 @@
     "precio": 1290,
     "foto": "https://i.postimg.cc/nLHD667y/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1788958873965
   },
   {
@@ -3621,7 +3498,7 @@
     "precio": 1570,
     "foto": "https://i.postimg.cc/66dGpW01/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1788959087190
   },
   {
@@ -3963,7 +3840,7 @@
     "precio": 10080,
     "foto": "https://i.postimg.cc/jj2cWKLd/pp.jpg",
     "categoria": "ORDEN Y LIMPIEZA",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1792094484269
   },
   {
@@ -4104,7 +3981,7 @@
   {
     "id": 1792886015355,
     "nombre": "AURICULAR VINCHA ROYALCELL  RP-G62",
-    "precio": 16800,
+    "precio": 21900,
     "foto": "https://i.postimg.cc/d3QNSqRr/MM.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false,
@@ -4113,7 +3990,7 @@
   {
     "id": 1792886139969,
     "nombre": "AURICULAR VINCHA ROYALCELL RP-G61",
-    "precio": 16800,
+    "precio": 18150,
     "foto": "https://i.postimg.cc/d3QNSqRr/MM.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false,
@@ -4280,5 +4157,23 @@
     "categoria": "CARGADORES",
     "suspendido": false,
     "fechaIngreso": 1795137702309
+  },
+  {
+    "id": 1795648288492,
+    "nombre": "CALENTADOR DE AGUA C/ENCHUFE",
+    "precio": 2510,
+    "foto": "https://i.postimg.cc/7YFMWcGF/HY.png",
+    "categoria": "HOGAR",
+    "suspendido": false,
+    "fechaIngreso": 1795648288492
+  },
+  {
+    "id": 1795648737612,
+    "nombre": "SET DESTORNILLADOR DE GOLPE X 6 AZUL",
+    "precio": 9960,
+    "foto": "https://i.postimg.cc/hhWzpkZS/K-104.jpg",
+    "categoria": "HERRAMIENTAS",
+    "suspendido": false,
+    "fechaIngreso": 1795648737612
   }
 ]
