@@ -39,7 +39,7 @@
     "precio": 3310,
     "foto": "https://i.postimg.cc/zGfFFRHP/TMCC607.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 23,
@@ -1092,7 +1092,7 @@
     "precio": 2100,
     "foto": "https://i.postimg.cc/02LNbfTq/Whats-App-Image-2025-09-10-at-20-57-09-3.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1795136922990
   },
   {
@@ -1160,7 +1160,7 @@
     "precio": 11830,
     "foto": "https://i.postimg.cc/mk0Dm5d4/BALANZACUADRADA.jpg",
     "categoria": "BALANZAS",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 279,
@@ -1427,7 +1427,7 @@
     "precio": 4600,
     "foto": "https://i.postimg.cc/sXBhf5GK/CARGA.png",
     "categoria": "CARGADORES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1783028839243
   },
   {
@@ -2305,15 +2305,6 @@
     "fechaIngreso": 1780696061070
   },
   {
-    "id": 1780696186069,
-    "nombre": "DEPILADORA PARA DAMA RECARGABLE",
-    "precio": 8170,
-    "foto": "https://i.postimg.cc/xjBfd8Mt/zz.jpg",
-    "categoria": "ACCESORIOS P/ BELLEZA",
-    "suspendido": true,
-    "fechaIngreso": 1780696186069
-  },
-  {
     "id": 1780696281925,
     "nombre": "JARRA DE VIDRIO CON MANIJA 1.8L ",
     "precio": 9940,
@@ -2706,7 +2697,7 @@
     "precio": 4600,
     "foto": "https://i.postimg.cc/pryJrXL2/CL.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1783549116581
   },
   {
@@ -2751,7 +2742,7 @@
     "precio": 4650,
     "foto": "https://i.postimg.cc/y6tFVLRs/CE.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1785370898350
   },
   {
@@ -2870,15 +2861,6 @@
     "categoria": "NIÑOS",
     "suspendido": false,
     "fechaIngreso": 1785371798215
-  },
-  {
-    "id": 1785371825295,
-    "nombre": "PELOTA FUTBOL N°5 COLORES",
-    "precio": 7900,
-    "foto": "https://i.postimg.cc/Hs9GSVmd/FB5015.jpg",
-    "categoria": "NIÑOS",
-    "suspendido": true,
-    "fechaIngreso": 1785371825295
   },
   {
     "id": 1785371938751,
@@ -3066,7 +3048,7 @@
     "precio": 2240,
     "foto": "https://i.postimg.cc/VLXRX92W/MELECH-720.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1785850724747
   },
   {
@@ -3340,15 +3322,6 @@
     "fechaIngreso": 1787857692528
   },
   {
-    "id": 1787857928595,
-    "nombre": "PARLANTE PORTATIL RGB KST-1828",
-    "precio": 14560,
-    "foto": "https://i.postimg.cc/fbfn1tM8/PP2.jpg",
-    "categoria": "PARLANTES Y MICROFONOS",
-    "suspendido": true,
-    "fechaIngreso": 1787857928595
-  },
-  {
     "id": 1788462256163,
     "nombre": "BOTELLA TERMO 500ML C/TERMOMETRO LED",
     "precio": 8750,
@@ -3498,7 +3471,7 @@
     "precio": 1570,
     "foto": "https://i.postimg.cc/66dGpW01/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1788959087190
   },
   {
@@ -4175,5 +4148,149 @@
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
     "fechaIngreso": 1795648737612
+  },
+  {
+    "id": 1795913177299,
+    "nombre": "BILLETERA DE HOMBRE",
+    "precio": 6900,
+    "foto": "https://i.postimg.cc/X7T4cPqj/xx.png",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795913177300
+  },
+  {
+    "id": 1795913535487,
+    "nombre": "BROCHES CHICOS NEGROS Y PASTELES X 10 U",
+    "precio": 5900,
+    "foto": "https://i.postimg.cc/hjydqnM5/HEBILLACH.png",
+    "categoria": "COLITAS Y BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1795913535487
+  },
+  {
+    "id": 1795913644410,
+    "nombre": "BOCHES CHICOS METAL IND",
+    "precio": 1100,
+    "foto": "https://i.postimg.cc/vHgvcjXX/hebillametalstras.jpg",
+    "categoria": "COLITAS Y BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1795913644410
+  },
+  {
+    "id": 1795913961825,
+    "nombre": "PAQ. COLITAS LYCRA NEGRAS X 12 CARTONES DE 6 UNI C/U ",
+    "precio": 4900,
+    "foto": "https://i.postimg.cc/3JPRV8KC/IMG-20260502-205942.jpg",
+    "categoria": "COLITAS Y BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1795913961825
+  },
+  {
+    "id": 1795914075157,
+    "nombre": "PAQ. COLITAS LYCRA COLORES VARIOS X 12 CARTONES DE 6 UNI C/U",
+    "precio": 4900,
+    "foto": "https://i.postimg.cc/jS7WSW8y/IMG-20260502-205923.jpg",
+    "categoria": "COLITAS Y BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1795914075157
+  },
+  {
+    "id": 1795914187992,
+    "nombre": "PAQ. COLITAS LYCRA BCO/NEGRO X 12 CARTONES DE 6 UNI C/U -",
+    "precio": 4900,
+    "foto": "https://i.postimg.cc/vZf0Tj3d/colitanerbco.jpg",
+    "categoria": "COLITAS Y BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1795914187992
+  },
+  {
+    "id": 1795914334920,
+    "nombre": "TERMINAL DE TRENZAS NEGRA/TRANS/COLOR X 12 PAQ",
+    "precio": 2800,
+    "foto": "https://i.postimg.cc/5yqq7L3k/IMG-20251112-205227.jpg",
+    "categoria": "COLITAS Y BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1795914334920
+  },
+  {
+    "id": 1795914625070,
+    "nombre": "GORRAS VARIOS MODELOS DISPONIBLES ",
+    "precio": 7900,
+    "foto": "https://i.postimg.cc/1RYdDZdK/IMG-20251113-084239.jpg",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795914625070
+  },
+  {
+    "id": 1795914735348,
+    "nombre": "LENTES DE AUMENTO DE 1.50 A 4.00 VARIOS MODELOS DISPONIBLES",
+    "precio": 2600,
+    "foto": "https://i.postimg.cc/nhMMFbk2/lentesaumento.jpg",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795914735348
+  },
+  {
+    "id": 1795914853463,
+    "nombre": "LENTES DE SOL VARIOS MODELOS DISPONIBLES",
+    "precio": 3500,
+    "foto": "https://i.postimg.cc/L6Q60QpS/lentessol.jpg",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795914853463
+  },
+  {
+    "id": 1795914950251,
+    "nombre": "DELINEADOR DE OJOS RETRACTIL X 12 UNI.",
+    "precio": 7900,
+    "foto": "https://i.postimg.cc/tCD43kP4/mm.png",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795914950251
+  },
+  {
+    "id": 1795915007120,
+    "nombre": "LABIAL BRASILERO X 12 UNI",
+    "precio": 11000,
+    "foto": "https://i.postimg.cc/bJrt4DBB/labialbrasilero.jpg",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795915007120
+  },
+  {
+    "id": 1795915230397,
+    "nombre": "MORRAL DE HOMBRE VARIOS COLORES",
+    "precio": 12900,
+    "foto": "https://i.postimg.cc/zvGWhSPf/bando-h.png",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795915230397
+  },
+  {
+    "id": 1795915263917,
+    "nombre": "MORRAL MUJER VARIOS COLORES",
+    "precio": 12900,
+    "foto": "https://i.postimg.cc/WbJzHHrb/bando-m.png",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795915263917
+  },
+  {
+    "id": 1795915336217,
+    "nombre": "RIÑONERAS HOMBRE",
+    "precio": 8900,
+    "foto": "https://i.postimg.cc/sxX5FFXt/8464d29cc7df414caf8a85ffa4102588.jpg",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795915336217
+  },
+  {
+    "id": 1795915373381,
+    "nombre": "RIÑONERAS MUJER",
+    "precio": 8900,
+    "foto": "https://i.postimg.cc/4xz7S4Pm/D-NQ-NP-755396-MLA80432143007-112024-O.webp",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1795915373381
   }
 ]
