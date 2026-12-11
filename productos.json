@@ -2,7 +2,7 @@
   {
     "id": 4,
     "nombre": "CARGADOR RAPIDO TIPO C ROYALCELL 5.0A",
-    "precio": 4600,
+    "precio": 5060,
     "foto": "https://i.postimg.cc/PxSyymsB/cargador5A.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -11,7 +11,7 @@
   {
     "id": 7,
     "nombre": "ADAPTADOR INTERNACIONAL VIAJERO ",
-    "precio": 3400,
+    "precio": 3740,
     "foto": "https://i.postimg.cc/hj1sYYQr/ADAPTADOR.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -19,7 +19,7 @@
   {
     "id": 8,
     "nombre": "CABEZAL CARGADOR 25W",
-    "precio": 4870,
+    "precio": 5357,
     "foto": "https://i.postimg.cc/KztWhgND/SM-27.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -27,7 +27,7 @@
   {
     "id": 18,
     "nombre": "CARGADOR ROYALCEL V8 5A",
-    "precio": 3980,
+    "precio": 4378,
     "foto": "https://i.postimg.cc/43XfHbgL/Whats-App-Image-2025-09-10-at-20-57-09-1.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -36,7 +36,7 @@
   {
     "id": 20,
     "nombre": "CABEZAL TIME USB TIPO C 18W",
-    "precio": 3310,
+    "precio": 3641,
     "foto": "https://i.postimg.cc/zGfFFRHP/TMCC607.jpg",
     "categoria": "CARGADORES",
     "suspendido": true
@@ -52,7 +52,7 @@
   {
     "id": 26,
     "nombre": "OTG TIPO C",
-    "precio": 650,
+    "precio": 676,
     "foto": "https://i.postimg.cc/d17mNw57/USBTC.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -60,7 +60,7 @@
   {
     "id": 27,
     "nombre": "CABLE HDMI 1.5M",
-    "precio": 2030,
+    "precio": 2112,
     "foto": "https://i.postimg.cc/L4wfQkpq/CABLEUSB.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -69,7 +69,7 @@
   {
     "id": 28,
     "nombre": "CABLE TIPO C PUNTA DE METAL",
-    "precio": 1790,
+    "precio": 1862,
     "foto": "https://i.postimg.cc/wMK5Yd3B/CABLE-PUNTA-METAL.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -78,7 +78,7 @@
   {
     "id": 29,
     "nombre": "CABLE M. TIPO C DATOS 3.1A",
-    "precio": 1680,
+    "precio": 1749,
     "foto": "https://i.postimg.cc/MpBny6Kj/CAB-41002.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -87,7 +87,7 @@
   {
     "id": 30,
     "nombre": "CABLE TIME TIPO C A TIPO C 1M 45W",
-    "precio": 1850,
+    "precio": 1924,
     "foto": "https://i.postimg.cc/cJpyfWC6/CAB-44002.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -96,7 +96,7 @@
   {
     "id": 31,
     "nombre": "CABLE V3 CON FILTRO 1.5M",
-    "precio": 1257,
+    "precio": 1308,
     "foto": "https://i.postimg.cc/c1BjwyVJ/CAB-45008.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -104,7 +104,7 @@
   {
     "id": 32,
     "nombre": "CABLE V8 EN BOLSA TIME 3.1A",
-    "precio": 1135,
+    "precio": 1181,
     "foto": "https://i.postimg.cc/SxtJFnT5/TMCB-6232.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -120,7 +120,7 @@
   {
     "id": 35,
     "nombre": "CABLE AUXILIAR 1,5M BOLSA",
-    "precio": 1380,
+    "precio": 1436,
     "foto": "https://i.postimg.cc/Mphrk22Q/Whats-App-Image-2025-09-10-at-20-57-07-1.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -129,7 +129,7 @@
   {
     "id": 37,
     "nombre": "CABLE AUXILIAR 3M",
-    "precio": 1740,
+    "precio": 1811,
     "foto": "https://i.postimg.cc/K8SLVVP1/Captura-de-pantalla-2025-09-11-200114.png",
     "categoria": "CABLES",
     "suspendido": false,
@@ -138,7 +138,7 @@
   {
     "id": 38,
     "nombre": "CABLE LEGATUS V8 5A",
-    "precio": 1580,
+    "precio": 1644,
     "foto": "https://i.postimg.cc/2yD2C6vZ/Whats-App-Image-2025-09-10-at-20-57-09.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -147,7 +147,7 @@
   {
     "id": 39,
     "nombre": "CABLE M. ROYALCEL V8 5A",
-    "precio": 1725,
+    "precio": 1795,
     "foto": "https://i.postimg.cc/vZWknJ8M/Whats-App-Image-2025-09-10-at-23-33-22-2.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -156,7 +156,7 @@
   {
     "id": 40,
     "nombre": "CABLE M. ROYALCEL TIPO C 5A",
-    "precio": 1725,
+    "precio": 1795,
     "foto": "https://i.postimg.cc/43GCFJ2m/Whats-App-Image-2025-09-10-at-23-33-23.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -165,7 +165,7 @@
   {
     "id": 41,
     "nombre": "CABLE OTG CAJA VERDE VS-K07",
-    "precio": 599,
+    "precio": 624,
     "foto": "https://i.postimg.cc/QCdqcPTB/2343.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -173,7 +173,7 @@
   {
     "id": 42,
     "nombre": "IPHONE CABLE USB 1M",
-    "precio": 2400,
+    "precio": 2497,
     "foto": "https://i.postimg.cc/2SsWstnq/Captura-de-pantalla-2025-09-11-194526.png",
     "categoria": "CABLES",
     "suspendido": false,
@@ -182,7 +182,7 @@
   {
     "id": 43,
     "nombre": "CABLE USB TIPO C 3.0",
-    "precio": 1300,
+    "precio": 1353,
     "foto": "https://i.postimg.cc/cL2zVdDQ/Captura-de-pantalla-2025-09-11-195558.png",
     "categoria": "CABLES",
     "suspendido": false
@@ -190,7 +190,7 @@
   {
     "id": 44,
     "nombre": "CABLE USB V8 3.0",
-    "precio": 1570,
+    "precio": 1634,
     "foto": "https://i.postimg.cc/YS764V05/Captura-de-pantalla-2025-09-11-195733.png",
     "categoria": "CABLES",
     "suspendido": false
@@ -198,7 +198,7 @@
   {
     "id": 45,
     "nombre": "CABLE VGA 3M HEMBRA",
-    "precio": 2375,
+    "precio": 2471,
     "foto": "https://i.postimg.cc/0jhJrHd1/CAB-45019.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -232,10 +232,11 @@
   {
     "id": 66,
     "nombre": "ABRELATAS/DESTAPADOR BLISTER",
-    "precio": 960,
+    "precio": 1150,
     "foto": "https://i.postimg.cc/1t4gbHD3/abrelaaas.jpg",
     "categoria": "COCINA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797024538702
   },
   {
     "id": 67,
@@ -1092,7 +1093,7 @@
     "precio": 2100,
     "foto": "https://i.postimg.cc/02LNbfTq/Whats-App-Image-2025-09-10-at-20-57-09-3.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1795136922990
   },
   {
@@ -1139,7 +1140,7 @@
   {
     "id": 271,
     "nombre": "CABLE TIPO C 3.1 BOLSA",
-    "precio": 1120,
+    "precio": 1166,
     "foto": "https://i.postimg.cc/SQLWJLvx/cabletipoc.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -1266,7 +1267,7 @@
   {
     "id": 299,
     "nombre": "CARGADOR TIPO C 3.4A LEGATUS",
-    "precio": 2745,
+    "precio": 3020,
     "foto": "https://i.postimg.cc/bvd1mtcV/cargadorlega.png",
     "categoria": "CARGADORES",
     "suspendido": true,
@@ -1275,7 +1276,7 @@
   {
     "id": 300,
     "nombre": "CABEZAL IPHONE 20W PATA ARGENTINA/ USB-C",
-    "precio": 4067,
+    "precio": 4474,
     "foto": "https://i.postimg.cc/bvGW4r4w/cabezal20w.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -1283,7 +1284,7 @@
   {
     "id": 301,
     "nombre": "CABLE 4 EN 1",
-    "precio": 2465,
+    "precio": 2565,
     "foto": "https://i.postimg.cc/vTGP8ZSR/cable4en1.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -1358,7 +1359,7 @@
   {
     "id": 321,
     "nombre": "CABLE PS4 (V8) BOLSITA C/FILTRO 2.2MM",
-    "precio": 1330,
+    "precio": 1384,
     "foto": "https://i.postimg.cc/zXDtHpvB/CABLE.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -1366,7 +1367,7 @@
   {
     "id": 325,
     "nombre": "CARGADOR MICRO 5.0A 2USB C.RAPIDA LEGATUS",
-    "precio": 4500,
+    "precio": 4950,
     "foto": "https://i.postimg.cc/PqX8JR4M/Captura-de-pantalla-2026-01-31-143511.png",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -1383,7 +1384,7 @@
   {
     "id": 1772715449206,
     "nombre": "CABLE HDMI MALLADO 3M",
-    "precio": 2718.99,
+    "precio": 2830,
     "foto": "https://i.postimg.cc/t46yWFNr/HDMI3MM.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -1392,7 +1393,7 @@
   {
     "id": 1772715591964,
     "nombre": "CARGADOR V8 3.1 TIME CABLE DESMONTABLE ",
-    "precio": 1990,
+    "precio": 2189,
     "foto": "https://i.postimg.cc/dQ7qJMZH/CARGADOR.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -1408,7 +1409,7 @@
   {
     "id": 1773349731406,
     "nombre": "CABLE TIPO 8 PARA TV,CONSOLAS,RADIOS, NOTBOOKS",
-    "precio": 1920,
+    "precio": 1998,
     "foto": "https://i.postimg.cc/2yvpkscd/CABLE-UNIV.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -1424,7 +1425,7 @@
   {
     "id": 1773350853912,
     "nombre": "CARGADOR LIGHTNING ROYALCELL",
-    "precio": 4600,
+    "precio": 5060,
     "foto": "https://i.postimg.cc/sXBhf5GK/CARGA.png",
     "categoria": "CARGADORES",
     "suspendido": true,
@@ -1433,7 +1434,7 @@
   {
     "id": 1773351313834,
     "nombre": "IPHONE CABLE LIGHTNING 1M ROYALCELL ",
-    "precio": 1396,
+    "precio": 1453,
     "foto": "https://i.postimg.cc/fTn0wSMm/CAB.png",
     "categoria": "CABLES",
     "suspendido": true,
@@ -1442,7 +1443,7 @@
   {
     "id": 1773690530862,
     "nombre": "IPHONE CABLE TIPO C 1M",
-    "precio": 2600,
+    "precio": 2705,
     "foto": "https://i.postimg.cc/Z5yPmmZ9/iphn.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -1477,7 +1478,7 @@
   {
     "id": 1774045710048,
     "nombre": "CABLE 4 EN 1 UNIVERSAL",
-    "precio": 2870,
+    "precio": 2986,
     "foto": "https://i.postimg.cc/gkrNTGMP/CABLE4EN1.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -1528,7 +1529,7 @@
   {
     "id": 1774562131265,
     "nombre": "CABLE TIPO C 20W AITECH",
-    "precio": 2250,
+    "precio": 2342,
     "foto": "https://i.postimg.cc/C5CF30TZ/cable1.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -1579,7 +1580,7 @@
   {
     "id": 1776197680330,
     "nombre": "CARGADOR SAMSUMG 45W",
-    "precio": 5870,
+    "precio": 6457,
     "foto": "https://i.postimg.cc/05zQmKvy/c45.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -1727,7 +1728,7 @@
   {
     "id": 1777122731892,
     "nombre": "CARGADOR CABEZAL I PHONE USB C 35W",
-    "precio": 3360,
+    "precio": 3696,
     "foto": "https://i.postimg.cc/wTcmfmZw/305165d9-4bad-42ca-8a04-3241b6755551.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -1752,7 +1753,7 @@
   {
     "id": 1777125561395,
     "nombre": "IPHONE CABLE 3.1 TIME CAB-43003",
-    "precio": 1670,
+    "precio": 1738,
     "foto": "https://i.postimg.cc/PrRNFLNg/CABLEIP.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -1825,7 +1826,7 @@
   {
     "id": 1777737682093,
     "nombre": "CABLE TIPO C CON LUZ 41016",
-    "precio": 2019.98,
+    "precio": 2102,
     "foto": "https://i.postimg.cc/kXhV2St4/CTC.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -1949,7 +1950,7 @@
   {
     "id": 1778884771450,
     "nombre": "CABLE TIPO C 25W MOTOROLA ",
-    "precio": 1500,
+    "precio": 1562,
     "foto": "https://i.postimg.cc/HxqVjTVv/bv.jpg",
     "categoria": "CABLES",
     "suspendido": false
@@ -2118,7 +2119,7 @@
   {
     "id": 1779932098854,
     "nombre": "CABLE AUXILIAR CORDON 3.5",
-    "precio": 800,
+    "precio": 833,
     "foto": "https://i.postimg.cc/43M5Zhz4/CC.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -2172,7 +2173,7 @@
   {
     "id": 1779991682258,
     "nombre": "CABLE LIGHTINING ENGOMADO LEGATUS 5A",
-    "precio": 1790,
+    "precio": 1862,
     "foto": "https://i.postimg.cc/ryQHrNRQ/CC.webp",
     "categoria": "CABLES",
     "suspendido": false,
@@ -2190,7 +2191,7 @@
   {
     "id": 1779992396455,
     "nombre": "CARGADOR DE AUTO Y TRANSMISOR  FM 3.1A",
-    "precio": 4400,
+    "precio": 4840,
     "foto": "https://i.postimg.cc/FH3QtCTt/CC.webp",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2199,16 +2200,16 @@
   {
     "id": 1780010126159,
     "nombre": "IPHONE CABLE ENGOMADO  20W AITECH",
-    "precio": 2240,
+    "precio": 2330,
     "foto": "https://i.postimg.cc/q7LygfsT/CC.jpg",
     "categoria": "CABLES",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1780010126159
   },
   {
     "id": 1780010282060,
     "nombre": "IPHONE CABLE ROYALCELL MALLADO",
-    "precio": 1750,
+    "precio": 1821,
     "foto": "https://i.postimg.cc/ZRnBRWYx/CC.webp",
     "categoria": "CABLES",
     "suspendido": true,
@@ -2337,7 +2338,7 @@
     "precio": 6550,
     "foto": "https://i.postimg.cc/DyKq3Wtm/des2.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1781216168448
   },
   {
@@ -2676,7 +2677,7 @@
   {
     "id": 1783548593477,
     "nombre": "CARGADOR HYTOSHY 168W",
-    "precio": 8260,
+    "precio": 9086,
     "foto": "https://i.postimg.cc/8PNT2JsC/H168.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2685,7 +2686,7 @@
   {
     "id": 1783548886069,
     "nombre": "CARGADOR BASE INALÁMBRICO AITECH CARGA RAPIDA",
-    "precio": 8380,
+    "precio": 9218,
     "foto": "https://i.postimg.cc/HsZF6VyP/AI.jpg",
     "categoria": "CARGADORES",
     "suspendido": true,
@@ -2694,7 +2695,7 @@
   {
     "id": 1783549116581,
     "nombre": "CARGADOR LIGHTNING 5.0A LEGATUS",
-    "precio": 4600,
+    "precio": 5060,
     "foto": "https://i.postimg.cc/pryJrXL2/CL.jpg",
     "categoria": "CARGADORES",
     "suspendido": true,
@@ -2721,7 +2722,7 @@
   {
     "id": 1785370750500,
     "nombre": "CABLE DE AUDIO DE 2 A 1",
-    "precio": 900,
+    "precio": 937,
     "foto": "https://i.postimg.cc/h4yMQ1Yr/IMG-8059.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -2730,7 +2731,7 @@
   {
     "id": 1785370835918,
     "nombre": "CABEZAL A-C 66W",
-    "precio": 5300,
+    "precio": 5830,
     "foto": "https://i.postimg.cc/44WY35js/96332.png",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2739,10 +2740,10 @@
   {
     "id": 1785370898350,
     "nombre": "CARGADOR DE AUTO 4.5 W C/USB TRANSPARENTE ILUMINADO",
-    "precio": 4650,
+    "precio": 5115,
     "foto": "https://i.postimg.cc/y6tFVLRs/CE.jpg",
     "categoria": "CARGADORES",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1785370898350
   },
   {
@@ -3090,7 +3091,7 @@
   {
     "id": 1786402860087,
     "nombre": "CARGADOR TIPO C 5A LEGATUS",
-    "precio": 4600,
+    "precio": 5060,
     "foto": "https://i.postimg.cc/VkxmWKNf/cl.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3279,7 +3280,7 @@
   {
     "id": 1787855829406,
     "nombre": "LINTERNA LED A PILAS ENGOMADA CHICA",
-    "precio": 1800,
+    "precio": 1980,
     "foto": "https://i.postimg.cc/DZ4kCCpD/LLL.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3333,7 +3334,7 @@
   {
     "id": 1788462343370,
     "nombre": "CARGADOR TIME V8 2.1A",
-    "precio": 1990,
+    "precio": 2189,
     "foto": "https://i.postimg.cc/R0Zn8TjK/TMCC216.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3486,7 +3487,7 @@
   {
     "id": 1788959536727,
     "nombre": "CARGADOR IBEK 4.8 TC 2 USB",
-    "precio": 4900,
+    "precio": 5390,
     "foto": "https://i.postimg.cc/bJ5LYz9t/aa.webp",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3495,7 +3496,7 @@
   {
     "id": 1788959629097,
     "nombre": "CARGADOR IBEK 5.1 TC",
-    "precio": 5540,
+    "precio": 6094,
     "foto": "https://i.postimg.cc/BvQdXnH5/aa.webp",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3513,7 +3514,7 @@
   {
     "id": 1788960822906,
     "nombre": "CABLE PARA IMPRESORA",
-    "precio": 1870,
+    "precio": 1946,
     "foto": "https://i.postimg.cc/ydnhW7hW/aa.webp",
     "categoria": "CABLES",
     "suspendido": false,
@@ -3522,7 +3523,7 @@
   {
     "id": 1788960955391,
     "nombre": "JACK AUXILIAR TC",
-    "precio": 2950,
+    "precio": 3069,
     "foto": "https://i.postimg.cc/1R2nBgzn/aajpg.webp",
     "categoria": "CABLES",
     "suspendido": false,
@@ -3531,7 +3532,7 @@
   {
     "id": 1788961027828,
     "nombre": "JACK AUXILIAR LIGHTNING ",
-    "precio": 3050,
+    "precio": 3174,
     "foto": "https://i.postimg.cc/bwjgvy4Q/aa.png",
     "categoria": "CABLES",
     "suspendido": false,
@@ -3540,7 +3541,7 @@
   {
     "id": 1789075641224,
     "nombre": "CARGADOR TIME 45W TC CC-59223",
-    "precio": 8330,
+    "precio": 9163,
     "foto": "https://i.postimg.cc/8cCd77zV/aa.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3909,7 +3910,7 @@
   {
     "id": 1792884635233,
     "nombre": "CABLE TIPO C ENGOMADO 120W 6A",
-    "precio": 1380,
+    "precio": 1436,
     "foto": "https://i.postimg.cc/3RtdmBnf/mmjpg.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -4035,7 +4036,7 @@
   {
     "id": 1793464310443,
     "nombre": "CABLE 3 A 3 ",
-    "precio": 2100,
+    "precio": 2414,
     "foto": "https://i.postimg.cc/vHxTsnPm/ab1.webp",
     "categoria": "CABLES",
     "suspendido": false,
@@ -4044,7 +4045,7 @@
   {
     "id": 1793464385554,
     "nombre": "CARGADOR DE AUTO 55W PD",
-    "precio": 4380,
+    "precio": 4818,
     "foto": "https://i.postimg.cc/gk3whR3N/ab2.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -4053,7 +4054,7 @@
   {
     "id": 1793464521449,
     "nombre": "COMPRESOR A ENCENDEDOR AUTO",
-    "precio": 16390,
+    "precio": 18029,
     "foto": "https://i.postimg.cc/HW9D7kVk/ab4.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -4125,7 +4126,7 @@
   {
     "id": 1795137702309,
     "nombre": "CARGADOR TIME 3.1 TIPO C 2USB",
-    "precio": 3390,
+    "precio": 3729,
     "foto": "https://i.postimg.cc/8CvmZLBK/TMCC818.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -4292,5 +4293,14 @@
     "categoria": "VARIOS",
     "suspendido": false,
     "fechaIngreso": 1795915373381
+  },
+  {
+    "id": 1797025357042,
+    "nombre": "PAQ. COLITAS LYCRA BLANCAS X 12 CARTONES DE 6 UNI C/U -",
+    "precio": 4900,
+    "foto": "https://i.postimg.cc/9Qt7YTFQ/colitas.jpg",
+    "categoria": "COLITAS Y BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1797025357190
   }
 ]
