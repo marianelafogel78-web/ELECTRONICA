@@ -241,10 +241,11 @@
   {
     "id": 67,
     "nombre": "AFILADOR DE CUCHILLO 3 EN 1",
-    "precio": 2280,
+    "precio": 2610,
     "foto": "https://i.postimg.cc/QxyytZQc/BN1642.jpg",
     "categoria": "COCINA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797026719133
   },
   {
     "id": 69,
@@ -407,7 +408,7 @@
   {
     "id": 107,
     "nombre": "ESPEJO LED LUZ FRIA A PILA Y USB",
-    "precio": 10950,
+    "precio": 11400,
     "foto": "https://i.postimg.cc/qM00tvwj/ESP-91013.jpg",
     "categoria": "ACCESORIOS P/ BELLEZA",
     "suspendido": false,
@@ -470,7 +471,7 @@
   {
     "id": 116,
     "nombre": "PLANCHITA DE PELO FLEQUILLO CHICA",
-    "precio": 3600,
+    "precio": 3900,
     "foto": "https://i.postimg.cc/sgTscGqv/SN-228.jpg",
     "categoria": "ACCESORIOS P/ BELLEZA",
     "suspendido": false,
@@ -836,7 +837,7 @@
   {
     "id": 195,
     "nombre": "LLAVE T SET 24 PIEZAS",
-    "precio": 3570,
+    "precio": 3740,
     "foto": "https://i.postimg.cc/G2BxhfZd/TS-024.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -1046,7 +1047,7 @@
   {
     "id": 237,
     "nombre": "VASO TERMICO 890ML C/SORBETE",
-    "precio": 13990,
+    "precio": 14700,
     "foto": "https://i.postimg.cc/Y0M2Z8MX/vt.jpg",
     "categoria": "TERMOS Y VASOS",
     "suspendido": false,
@@ -1292,7 +1293,7 @@
   {
     "id": 308,
     "nombre": "CORTA BARBA ONICA DE 3 CABEZALES RECARGABLE",
-    "precio": 16380,
+    "precio": 17780,
     "foto": "https://i.postimg.cc/qq4B0Wkn/cortabarba.jpg",
     "categoria": "ACCESORIOS P/ BELLEZA",
     "suspendido": false,
@@ -1736,7 +1737,7 @@
   {
     "id": 1777122862432,
     "nombre": "PARLANTE BT MINI ASTRONAUTA",
-    "precio": 6890,
+    "precio": 7050,
     "foto": "https://i.postimg.cc/Jz2CMMMk/GTS-2097.jpg",
     "categoria": "PARLANTES Y MICROFONOS",
     "suspendido": false,
@@ -3748,7 +3749,7 @@
   {
     "id": 1791563558471,
     "nombre": "SET DE 3 CUCHILLOS BLISTER ",
-    "precio": 9100,
+    "precio": 9550,
     "foto": "https://i.postimg.cc/SxvNh79v/pp.jpg",
     "categoria": "COCINA",
     "suspendido": false,
@@ -3793,7 +3794,7 @@
   {
     "id": 1792093856002,
     "nombre": "TORNO ELECTRICO MANICURA",
-    "precio": 10250,
+    "precio": 10700,
     "foto": "https://impotekno.com/fotos/8120-1.jpg",
     "categoria": "ACCESORIOS P/ BELLEZA",
     "suspendido": false,
@@ -3982,7 +3983,7 @@
   {
     "id": 1793463555938,
     "nombre": "RIZADOR DE CABELLO BARRIL CERAMICO 19MM",
-    "precio": 13750,
+    "precio": 14000,
     "foto": "https://i.postimg.cc/nMbmqGdq/aa2.jpg",
     "categoria": "ACCESORIOS P/ BELLEZA",
     "suspendido": false,
@@ -4081,7 +4082,7 @@
   {
     "id": 1795136438980,
     "nombre": "VASO TERMICO CON MANIJA 900ML",
-    "precio": 14000,
+    "precio": 14700,
     "foto": "https://i.postimg.cc/hP08wSmB/LD-01.jpg",
     "categoria": "TERMOS Y VASOS",
     "suspendido": false,
