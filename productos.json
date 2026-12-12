@@ -44,10 +44,11 @@
   {
     "id": 23,
     "nombre": "FUENTE ALIMENTACION UNIVERSAL 12V 3A",
-    "precio": 5205,
+    "precio": 5880,
     "foto": "https://i.postimg.cc/wMJg9Wwr/TMFT3009.jpg",
     "categoria": "FUENTES DE CARGA/ADAPTADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797033590721
   },
   {
     "id": 26,
@@ -78,7 +79,7 @@
   {
     "id": 29,
     "nombre": "CABLE M. TIPO C DATOS 3.1A",
-    "precio": 1749,
+    "precio": 1770,
     "foto": "https://i.postimg.cc/MpBny6Kj/CAB-41002.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -104,10 +105,11 @@
   {
     "id": 32,
     "nombre": "CABLE V8 EN BOLSA TIME 3.1A",
-    "precio": 1181,
+    "precio": 1240,
     "foto": "https://i.postimg.cc/SxtJFnT5/TMCB-6232.jpg",
     "categoria": "CABLES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797032557299
   },
   {
     "id": 33,
@@ -198,10 +200,11 @@
   {
     "id": 45,
     "nombre": "CABLE VGA 3M HEMBRA",
-    "precio": 2471,
+    "precio": 2520,
     "foto": "https://i.postimg.cc/0jhJrHd1/CAB-45019.jpg",
     "categoria": "CABLES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797033221517
   },
   {
     "id": 47,
@@ -258,15 +261,16 @@
   {
     "id": 71,
     "nombre": "BALANZA DIGITAL DE BAÑO PERSONAL",
-    "precio": 11690,
+    "precio": 11760,
     "foto": "https://i.postimg.cc/66fy4ctX/BL-91057.jpg",
     "categoria": "BALANZAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797030381131
   },
   {
     "id": 76,
     "nombre": "CONTROL REMOTO UNIVERSAL TV",
-    "precio": 3950,
+    "precio": 4260,
     "foto": "https://i.postimg.cc/PqFN2mdP/mm.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -291,7 +295,7 @@
   {
     "id": 85,
     "nombre": "PISTOLA DE RIEGO PARA MANGUERA",
-    "precio": 8439,
+    "precio": 8861,
     "foto": "https://i.postimg.cc/PrNr5gjw/manijaman.webp",
     "categoria": "HERRAMIENTAS",
     "suspendido": false
@@ -323,7 +327,7 @@
   {
     "id": 93,
     "nombre": "AURICULAR M10",
-    "precio": 6550,
+    "precio": 6878,
     "foto": "https://i.postimg.cc/c4s6Vj8d/AURIJK604.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -332,7 +336,7 @@
   {
     "id": 94,
     "nombre": "AURICULAR JK-607 GAMER",
-    "precio": 8400,
+    "precio": 8820,
     "foto": "https://i.postimg.cc/Mp9BPwPx/AURIKK607.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false
@@ -340,7 +344,7 @@
   {
     "id": 96,
     "nombre": "AURICULARES INALAMBRICOS TIME AU-17017",
-    "precio": 7910,
+    "precio": 8750,
     "foto": "https://i.postimg.cc/t4wfgb80/AURI.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -349,7 +353,7 @@
   {
     "id": 97,
     "nombre": "AURICULARES INALAMBLICOS I12",
-    "precio": 5880,
+    "precio": 6170,
     "foto": "https://i.postimg.cc/Dz2ywGd4/AU-17002.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -358,7 +362,7 @@
   {
     "id": 98,
     "nombre": "AURICULARES VINCHA BT",
-    "precio": 9050,
+    "precio": 9503,
     "foto": "https://i.postimg.cc/26MFHY5y/AURIVINCHA.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": true
@@ -366,7 +370,7 @@
   {
     "id": 100,
     "nombre": "VINCHA P47 BLUETOOTH ",
-    "precio": 5710,
+    "precio": 5996,
     "foto": "https://i.postimg.cc/mZtpnzn0/AR-1401.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false,
@@ -375,7 +379,7 @@
   {
     "id": 101,
     "nombre": "AURICULAR VINCHA BLUETOOTH LUZ RGB",
-    "precio": 9300,
+    "precio": 9765,
     "foto": "https://i.postimg.cc/6QPn43hv/AU-12006.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false
@@ -383,7 +387,7 @@
   {
     "id": 102,
     "nombre": "AURICULAR VINCHA CONEJO 150MA FM/MP3",
-    "precio": 7350,
+    "precio": 7718,
     "foto": "https://i.postimg.cc/qvdmgm7T/AU-14003.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false
@@ -391,7 +395,7 @@
   {
     "id": 103,
     "nombre": "AURICULAR VINCHA P9 PRO MAX",
-    "precio": 7926,
+    "precio": 8322,
     "foto": "https://i.postimg.cc/wB1xs9w0/AURI-P9.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false
@@ -540,7 +544,7 @@
   {
     "id": 134,
     "nombre": "INFLADOR MULTIUSO METALIZADO",
-    "precio": 4340,
+    "precio": 4550,
     "foto": "https://i.postimg.cc/RVB6h08N/INF-91006.jpg",
     "categoria": "VARIOS",
     "suspendido": false,
@@ -549,7 +553,7 @@
   {
     "id": 136,
     "nombre": "BALANZA POCKET GRAMERA 500GR SV-500",
-    "precio": 5740,
+    "precio": 6030,
     "foto": "https://i.postimg.cc/mDGgtznk/K-MH500.jpg",
     "categoria": "BALANZAS",
     "suspendido": false,
@@ -567,10 +571,11 @@
   {
     "id": 140,
     "nombre": "PILAS AAA X 60 UNIDADES",
-    "precio": 10407,
+    "precio": 12390,
     "foto": "https://i.postimg.cc/3wdMKSRZ/EEL0140.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797036315492
   },
   {
     "id": 141,
@@ -591,10 +596,11 @@
   {
     "id": 143,
     "nombre": "PILAS DOBLE AA 1.5V PACK X 60UNDS ORYX",
-    "precio": 1040,
+    "precio": 12390,
     "foto": "https://i.postimg.cc/Vs9hcQg8/OR-0155.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797036332252
   },
   {
     "id": 145,
@@ -617,7 +623,7 @@
   {
     "id": 150,
     "nombre": "PELOTA DE GOMA",
-    "precio": 950,
+    "precio": 998,
     "foto": "https://i.postimg.cc/Wz0LRzr5/pelotagoma.jpg",
     "categoria": "NIÑOS",
     "suspendido": false
@@ -625,7 +631,7 @@
   {
     "id": 151,
     "nombre": "PIZARRA 8.5PLG PERSONAJES",
-    "precio": 4200,
+    "precio": 4410,
     "foto": "https://i.postimg.cc/zGT0Z4Th/PIZ-140-N13.jpg",
     "categoria": "NIÑOS",
     "suspendido": false
@@ -633,7 +639,7 @@
   {
     "id": 159,
     "nombre": "LINTERNA  MINERA",
-    "precio": 3290,
+    "precio": 3530,
     "foto": "https://i.postimg.cc/bNDmz5Mg/aa.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -658,24 +664,26 @@
   },
   {
     "id": 164,
-    "nombre": "ADAPTADOR PARA FOCO X 5 UNIDADES",
-    "precio": 3745,
+    "nombre": "ADAPTADOR PARA FOCO X UNI",
+    "precio": 800,
     "foto": "https://i.postimg.cc/cCqCLxQr/ADAPTADOR-PARA-FOCO.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797033301428
   },
   {
     "id": 165,
     "nombre": "FOCO COMUN GIRATORIO",
-    "precio": 2350,
+    "precio": 2450,
     "foto": "https://i.postimg.cc/QdCp8wLC/TMFOC9751.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797031936154
   },
   {
     "id": 168,
     "nombre": "PROYECTOR ATARDECER",
-    "precio": 7420,
+    "precio": 7791,
     "foto": "https://i.postimg.cc/5yczcX01/LED-83068.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -684,7 +692,7 @@
   {
     "id": 170,
     "nombre": "LUZ DE EMERGENCIA 60LED ORYX",
-    "precio": 14600,
+    "precio": 15330,
     "foto": "https://i.postimg.cc/ZqSr20z7/LUZ-EMERGENCIA-60LED.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false
@@ -692,7 +700,7 @@
   {
     "id": 173,
     "nombre": "VELADOR LUNA Y ESTRELLA 7969KA",
-    "precio": 7900,
+    "precio": 8295,
     "foto": "https://i.postimg.cc/1t2Xs7Qx/LED-83011.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -701,7 +709,7 @@
   {
     "id": 174,
     "nombre": "TIRA LED NEON COLORES 5M",
-    "precio": 10730,
+    "precio": 11260,
     "foto": "https://i.postimg.cc/9MJPbhZd/LED-9730.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -710,10 +718,11 @@
   {
     "id": 175,
     "nombre": "LINTERNA RECARGABLE BUSCA HUELLA",
-    "precio": 19377,
+    "precio": 22050,
     "foto": "https://i.postimg.cc/43Z9T7wt/LINTERNA-RECARGABLE.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797031470639
   },
   {
     "id": 177,
@@ -727,7 +736,7 @@
   {
     "id": 179,
     "nombre": "TIRA LED 28X35 RGB 5M LED TIME",
-    "precio": 6790,
+    "precio": 7130,
     "foto": "https://i.postimg.cc/XvzxCszX/LED-83108.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -760,7 +769,7 @@
   {
     "id": 185,
     "nombre": "CINTA METRICA 3M ",
-    "precio": 1920,
+    "precio": 2030,
     "foto": "https://i.postimg.cc/8P7Nkz0v/1901.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -778,7 +787,7 @@
   {
     "id": 187,
     "nombre": "CINTA METRICA 7.5M",
-    "precio": 4620,
+    "precio": 4750,
     "foto": "https://i.postimg.cc/mDnpmByx/1903.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -796,7 +805,7 @@
   {
     "id": 190,
     "nombre": "ENCHUFE AMERICANO",
-    "precio": 825,
+    "precio": 883,
     "foto": "https://i.postimg.cc/kXW2NWMP/Captura-de-pantalla-2025-09-11-161544.png",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false
@@ -804,7 +813,7 @@
   {
     "id": 191,
     "nombre": "ENCHUFE HEMBRA",
-    "precio": 1245,
+    "precio": 1332,
     "foto": "https://i.postimg.cc/rygDfx7B/Captura-de-pantalla-2025-09-11-170802.png",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false
@@ -812,7 +821,7 @@
   {
     "id": 192,
     "nombre": "ENCHUFE MACHO",
-    "precio": 1245,
+    "precio": 1332,
     "foto": "https://i.postimg.cc/kMzJpGYM/Whats-App-Image-2025-09-10-at-20-57-08-1.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false
@@ -846,7 +855,7 @@
   {
     "id": 196,
     "nombre": "TRIPLE PIRAMIDE",
-    "precio": 2400,
+    "precio": 2568,
     "foto": "https://i.postimg.cc/13J5MHL2/Whats-App-Image-2025-09-10-at-20-57-08-3.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false,
@@ -855,7 +864,7 @@
   {
     "id": 197,
     "nombre": "TRIPLE X 2 ENTRADAS PLANO REFORZADO",
-    "precio": 1990,
+    "precio": 2129,
     "foto": "https://i.postimg.cc/L5pT9Lmk/Whats-App-Image-2025-09-10-at-20-57-08-2.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false
@@ -863,7 +872,7 @@
   {
     "id": 198,
     "nombre": "ZAPATILLA 3M",
-    "precio": 3590,
+    "precio": 3841,
     "foto": "https://i.postimg.cc/J4p922zN/Captura-de-pantalla-2025-09-11-161504.png",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false,
@@ -872,7 +881,7 @@
   {
     "id": 199,
     "nombre": "ZAPATILLA 5M",
-    "precio": 4950,
+    "precio": 5297,
     "foto": "https://i.postimg.cc/J4p922zN/Captura-de-pantalla-2025-09-11-161504.png",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false,
@@ -881,7 +890,7 @@
   {
     "id": 203,
     "nombre": "JOYSTICK PS 2",
-    "precio": 9480,
+    "precio": 9700,
     "foto": "https://i.postimg.cc/JhNH1JgQ/Whats-App-Image-2025-09-10-at-20-57-10-3.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -899,7 +908,7 @@
   {
     "id": 205,
     "nombre": "MOUSE INALAMBRICO TRANSPARENTE",
-    "precio": 9055,
+    "precio": 9508,
     "foto": "https://i.postimg.cc/Pqtx2kS5/MA200.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -908,7 +917,7 @@
   {
     "id": 207,
     "nombre": "TECLADO MINI KEYBOARD",
-    "precio": 8900,
+    "precio": 9345,
     "foto": "https://i.postimg.cc/qvHXBzvD/KY800.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -917,7 +926,7 @@
   {
     "id": 208,
     "nombre": "TECLADO USB NOGA",
-    "precio": 7560,
+    "precio": 7938,
     "foto": "https://i.postimg.cc/qqyzvf4f/78005USB.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -991,7 +1000,7 @@
   {
     "id": 219,
     "nombre": "TRIPODE 2.1M METAL",
-    "precio": 6600,
+    "precio": 6930,
     "foto": "https://i.postimg.cc/858GP755/TRP-72008.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false
@@ -999,7 +1008,7 @@
   {
     "id": 221,
     "nombre": "LUZ DE SELFIE",
-    "precio": 5320,
+    "precio": 5586,
     "foto": "https://i.postimg.cc/C1FXdwwk/LED-83001.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false
@@ -1055,7 +1064,7 @@
   },
   {
     "id": 240,
-    "nombre": "BOTELLA  7500ML",
+    "nombre": "BOTELLA  750ML",
     "precio": 14250,
     "foto": "https://i.postimg.cc/RhTPGK9x/SP750ML.jpg",
     "categoria": "TERMOS Y VASOS",
@@ -1074,7 +1083,7 @@
   {
     "id": 249,
     "nombre": "AURICULAR BLANCO BOLSITA",
-    "precio": 1725,
+    "precio": 1811,
     "foto": "https://i.postimg.cc/T1P7hxfh/AURI.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false
@@ -1082,7 +1091,7 @@
   {
     "id": 250,
     "nombre": "AURICULAR BOLSITA NEGRO Y BLANCO",
-    "precio": 1350,
+    "precio": 1418,
     "foto": "https://i.postimg.cc/BQVrT5GZ/AU-11006.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -1091,7 +1100,7 @@
   {
     "id": 253,
     "nombre": "AURICULAR S10+ SAMSUNG",
-    "precio": 2100,
+    "precio": 2200,
     "foto": "https://i.postimg.cc/02LNbfTq/Whats-App-Image-2025-09-10-at-20-57-09-3.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -1133,7 +1142,7 @@
   {
     "id": 269,
     "nombre": "PROYECTOR LASER",
-    "precio": 17500,
+    "precio": 18375,
     "foto": "https://i.postimg.cc/L6ZjBHVf/CC.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false
@@ -1208,7 +1217,7 @@
   {
     "id": 287,
     "nombre": "AURICULAR INALAMBRICO 5.3",
-    "precio": 8400,
+    "precio": 8820,
     "foto": "https://i.postimg.cc/2SN7wzYB/JK605.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -1243,7 +1252,7 @@
   {
     "id": 294,
     "nombre": "AURICULAR GATITO VINCHA",
-    "precio": 7350,
+    "precio": 7718,
     "foto": "https://i.postimg.cc/Z5KbkmY5/aurigatito.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false
@@ -1251,15 +1260,16 @@
   {
     "id": 296,
     "nombre": "CARGADOR DE NOTEBOOK C/FICHA LENOVO",
-    "precio": 11200,
+    "precio": 11900,
     "foto": "https://i.postimg.cc/tTwQY1xw/cargadornot.jpg",
     "categoria": "FUENTES DE CARGA/ADAPTADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797033470827
   },
   {
     "id": 298,
     "nombre": "AURICULAR INALAMBRICOS BLUETOOTH JS602",
-    "precio": 6990,
+    "precio": 7340,
     "foto": "https://i.postimg.cc/Y9Kqj5Hm/auribt.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -1302,7 +1312,7 @@
   {
     "id": 310,
     "nombre": "ZAPATILLA CARGADOR RACK CHARGER 66W",
-    "precio": 6860,
+    "precio": 7203,
     "foto": "https://i.postimg.cc/bNSVprB0/minizapa.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false
@@ -1318,7 +1328,7 @@
   {
     "id": 314,
     "nombre": "DESTORNILLADOR INALAMBRICO 48PC 5V",
-    "precio": 16800,
+    "precio": 17640,
     "foto": "https://i.postimg.cc/CMGHN8X2/destornillador.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false
@@ -1335,15 +1345,16 @@
   {
     "id": 317,
     "nombre": "FUENTE DE ALIMENTACIÓN 5V 2A",
-    "precio": 3150,
+    "precio": 3500,
     "foto": "https://i.postimg.cc/pXnv42YN/FUENTE.jpg",
     "categoria": "FUENTES DE CARGA/ADAPTADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797033614777
   },
   {
     "id": 318,
     "nombre": "SET DE LLAVE TUBO 46PCS",
-    "precio": 11200,
+    "precio": 11760,
     "foto": "https://i.postimg.cc/9QYQgmV6/SETLLAVE.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -1377,10 +1388,11 @@
   {
     "id": 327,
     "nombre": "PARCHE BICI",
-    "precio": 1150,
+    "precio": 1200,
     "foto": "https://i.postimg.cc/QMw99HzD/parche.png",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797036688400
   },
   {
     "id": 1772715449206,
@@ -1394,7 +1406,7 @@
   {
     "id": 1772715591964,
     "nombre": "CARGADOR V8 3.1 TIME CABLE DESMONTABLE ",
-    "precio": 2189,
+    "precio": 2298,
     "foto": "https://i.postimg.cc/dQ7qJMZH/CARGADOR.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -1418,18 +1430,19 @@
   {
     "id": 1773349888164,
     "nombre": "TRIPODE DE METAL CELULAR HASTA 1.10M",
-    "precio": 7140,
+    "precio": 8547,
     "foto": "https://i.postimg.cc/Y07RFT2C/TRIPODE.jpg",
     "categoria": "TECNOLOGIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797032185104
   },
   {
     "id": 1773350853912,
     "nombre": "CARGADOR LIGHTNING ROYALCELL",
-    "precio": 5060,
+    "precio": 5450,
     "foto": "https://i.postimg.cc/sXBhf5GK/CARGA.png",
     "categoria": "CARGADORES",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1783028839243
   },
   {
@@ -1521,7 +1534,7 @@
   {
     "id": 1774561925116,
     "nombre": "AURICULAR SPORT JBL ",
-    "precio": 1670,
+    "precio": 1837,
     "foto": "https://i.postimg.cc/d1pZwy1y/aurijblsp.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -1548,10 +1561,11 @@
   {
     "id": 1775139595442,
     "nombre": "GUANTES DE TRABAJO",
-    "precio": 1680,
+    "precio": 1699,
     "foto": "https://i.postimg.cc/CM4YzhK4/guantes.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797034020381
   },
   {
     "id": 1775139802103,
@@ -1565,10 +1579,11 @@
   {
     "id": 1775596208038,
     "nombre": "CABLE PUENTE 500 AMP. AUTO",
-    "precio": 9060,
+    "precio": 11025,
     "foto": "https://i.postimg.cc/PqRRDsS6/cablepuesnte.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797036569986
   },
   {
     "id": 1775596282096,
@@ -1581,7 +1596,7 @@
   {
     "id": 1776197680330,
     "nombre": "CARGADOR SAMSUMG 45W",
-    "precio": 6457,
+    "precio": 6780,
     "foto": "https://i.postimg.cc/05zQmKvy/c45.jpg",
     "categoria": "CARGADORES",
     "suspendido": false
@@ -1589,7 +1604,7 @@
   {
     "id": 1776197855033,
     "nombre": "MOUSE INALAMBRICO BLISTER",
-    "precio": 4400,
+    "precio": 4620,
     "foto": "https://i.postimg.cc/tTq1wfm8/MOU-150M07.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -1598,7 +1613,7 @@
   {
     "id": 1776199994222,
     "nombre": "AURICULAR INALAMBRICO M90 PRO",
-    "precio": 6860,
+    "precio": 7203,
     "foto": "https://i.postimg.cc/yYkw0rk5/JK603.webp",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -1668,7 +1683,7 @@
   {
     "id": 1776808892145,
     "nombre": "LINTERNA CON PARLANTE MP3",
-    "precio": 8420,
+    "precio": 8841,
     "foto": "https://i.postimg.cc/43DBwKfg/PARLINT.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -1703,7 +1718,7 @@
   {
     "id": 1776950369413,
     "nombre": "MAQUINA DE COSER A220V/ INCLUYE FUENTE",
-    "precio": 20200,
+    "precio": 22050,
     "foto": "https://i.postimg.cc/1XWY3rNK/SM-202A.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1746,10 +1761,11 @@
   {
     "id": 1777125280505,
     "nombre": "BALANZA MINI DIGITAL A PILA ",
-    "precio": 8080,
+    "precio": 9115,
     "foto": "https://i.postimg.cc/nzgvJdLr/BALANZA.JPG",
     "categoria": "BALANZAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797030430613
   },
   {
     "id": 1777125561395,
@@ -1787,10 +1803,11 @@
   {
     "id": 1777141191349,
     "nombre": "PEGAMENTO 3G X12 TIPO LA GOTITA",
-    "precio": 3936,
+    "precio": 4100,
     "foto": "https://i.postimg.cc/HnB9VFbJ/PEGAMENTO.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797036773335
   },
   {
     "id": 1777141259436,
@@ -1819,7 +1836,7 @@
   {
     "id": 1777737286896,
     "nombre": "LINTERNA MINERA LED Y SENSOR",
-    "precio": 4296,
+    "precio": 4511,
     "foto": "https://i.postimg.cc/J4TrTWrG/LN.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false
@@ -1827,7 +1844,7 @@
   {
     "id": 1777737682093,
     "nombre": "CABLE TIPO C CON LUZ 41016",
-    "precio": 2102,
+    "precio": 2120,
     "foto": "https://i.postimg.cc/kXhV2St4/CTC.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -1836,18 +1853,20 @@
   {
     "id": 1777738095045,
     "nombre": "ZAPATILLA  6 ENCHUFES 3 USB INTERRUPTOR",
-    "precio": 9065,
+    "precio": 9950,
     "foto": "https://i.postimg.cc/R0qxN3KB/ALARG.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797036116406
   },
   {
     "id": 1777738247770,
     "nombre": "ZAPATILLA 8 ENCHUFES 3 USB VERDE CELESTE",
-    "precio": 10255,
+    "precio": 11300,
     "foto": "https://i.postimg.cc/FFVCXrkw/AL.png",
     "categoria": "ENCHUFES/EXTENSIONES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1797036192598
   },
   {
     "id": 1777738475600,
@@ -1909,7 +1928,7 @@
   {
     "id": 1778002184418,
     "nombre": "SET DE HERRAMIENTAS 27PCS",
-    "precio": 31799,
+    "precio": 33389,
     "foto": "https://i.postimg.cc/15gtd2BZ/CAJAHE.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false
@@ -1934,7 +1953,7 @@
   {
     "id": 1778543221003,
     "nombre": "TENDER DE ROPA PARA PARED EXTENSIBLE 12M",
-    "precio": 16650,
+    "precio": 17460,
     "foto": "https://i.postimg.cc/yxqr7S1V/TR.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1983,7 +2002,7 @@
   {
     "id": 1779108794414,
     "nombre": "COMPRESOR DE AIRE DC12V",
-    "precio": 12810,
+    "precio": 13020,
     "foto": "https://i.postimg.cc/zv2sb8fr/CC.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -2035,7 +2054,7 @@
   {
     "id": 1779320348903,
     "nombre": "PELOTA SPINNER VOLADOR ",
-    "precio": 5740,
+    "precio": 6027,
     "foto": "https://i.postimg.cc/HxPyQhJw/BB.jpg",
     "categoria": "NIÑOS",
     "suspendido": false
@@ -2043,7 +2062,7 @@
   {
     "id": 1779320470859,
     "nombre": "LINTERNA MULTIFUNCIONAL C/ PANEL SOLAR",
-    "precio": 9730,
+    "precio": 10217,
     "foto": "https://i.postimg.cc/VLtCC4z3/BB.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false
@@ -2068,7 +2087,7 @@
   {
     "id": 1779320750332,
     "nombre": "LUZ P/BICI RECARGABLE LED",
-    "precio": 2100,
+    "precio": 2200,
     "foto": "https://i.postimg.cc/B685bKNx/BB.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2102,7 +2121,7 @@
   {
     "id": 1779330741588,
     "nombre": "LINTERNA RECARGABLE USB TIPO C BLISTER",
-    "precio": 3920,
+    "precio": 4116,
     "foto": "https://i.postimg.cc/fR0821Yd/mm.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2120,7 +2139,7 @@
   {
     "id": 1779932098854,
     "nombre": "CABLE AUXILIAR CORDON 3.5",
-    "precio": 833,
+    "precio": 840,
     "foto": "https://i.postimg.cc/43M5Zhz4/CC.jpg",
     "categoria": "CABLES",
     "suspendido": false,
@@ -2129,7 +2148,7 @@
   {
     "id": 1779932514553,
     "nombre": "JOYSTICK PS3 SPNY",
-    "precio": 14730,
+    "precio": 14990,
     "foto": "https://i.postimg.cc/ydtrfbfS/JT3.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2138,7 +2157,7 @@
   {
     "id": 1779932617442,
     "nombre": "JOYSTICK PS4 SONY",
-    "precio": 25990,
+    "precio": 27120,
     "foto": "https://i.postimg.cc/dVsZftTP/jt.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2165,7 +2184,7 @@
   {
     "id": 1779990936145,
     "nombre": "AURICULAR NOGA VOICE",
-    "precio": 10360,
+    "precio": 10878,
     "foto": "https://i.postimg.cc/TPFSpdyG/CC.webp",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false,
@@ -2282,7 +2301,7 @@
   {
     "id": 1780695597274,
     "nombre": "ATORNILLADOR 12V 2 BATERIAS",
-    "precio": 37100,
+    "precio": 40810,
     "foto": "https://i.postimg.cc/fWcXcGCd/zz.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -2309,7 +2328,7 @@
   {
     "id": 1780696281925,
     "nombre": "JARRA DE VIDRIO CON MANIJA 1.8L ",
-    "precio": 9940,
+    "precio": 10500,
     "foto": "https://i.postimg.cc/fbbnCQYx/zz.jpg",
     "categoria": "COCINA",
     "suspendido": false,
@@ -2318,7 +2337,7 @@
   {
     "id": 1780769615099,
     "nombre": "AURICULAR ROYALCELL IPHONE RE-10018",
-    "precio": 4410,
+    "precio": 4851,
     "foto": "https://i.postimg.cc/65qr95Zq/IPH.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -2363,7 +2382,7 @@
   {
     "id": 1781634471852,
     "nombre": "CABEZAL ADAPTADOR ENCHUFE ",
-    "precio": 570,
+    "precio": 610,
     "foto": "https://i.postimg.cc/7P98dzDB/zz.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false,
@@ -2372,7 +2391,7 @@
   {
     "id": 1781798921356,
     "nombre": "LUZ DE EMERGENCIA 60 LED CHICO",
-    "precio": 10500,
+    "precio": 11025,
     "foto": "https://i.postimg.cc/nLHKQSdN/aa.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2381,7 +2400,7 @@
   {
     "id": 1781799487140,
     "nombre": "SET DE LUZ LED PLACAR X3PCS C/CONTROL ",
-    "precio": 7980,
+    "precio": 8240,
     "foto": "https://i.postimg.cc/cLYZ8XKT/aa.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2444,7 +2463,7 @@
   {
     "id": 1782335557634,
     "nombre": "LÁMPARA MULTIFUNCIONAL CÚPULA GIRATORIA CARGA PILAS/USB/SOLAR",
-    "precio": 11530,
+    "precio": 12107,
     "foto": "https://i.postimg.cc/Gm0rrg5T/HW-978W.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2453,7 +2472,7 @@
   {
     "id": 1782337011449,
     "nombre": "LINTERNA 4 LED COB USB RECARGABLE INDICADOR DE BATERIA",
-    "precio": 5200,
+    "precio": 5460,
     "foto": "https://i.postimg.cc/XYwgDX57/ll3.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2480,7 +2499,7 @@
   {
     "id": 1782338255575,
     "nombre": "SOPORTE FIJO TV 14-42PLG",
-    "precio": 3500,
+    "precio": 3690,
     "foto": "https://i.postimg.cc/wxCbyZ8X/SP-73005.jpg",
     "categoria": "SOPORTES TV/CELU",
     "suspendido": false,
@@ -2489,7 +2508,7 @@
   {
     "id": 1782339017881,
     "nombre": "CUTTER",
-    "precio": 1300,
+    "precio": 1450,
     "foto": "https://i.postimg.cc/d3YHXZBL/cjpg.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -2498,9 +2517,9 @@
   {
     "id": 1782859300905,
     "nombre": "ASPIRADORA PORTATIL VACCUN",
-    "precio": 7200,
+    "precio": 7350,
     "foto": "https://i.postimg.cc/tTKNYfFY/AS-228.jpg",
-    "categoria": "ORDEN Y LIMPIEZA",
+    "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1782859300906
   },
@@ -2525,7 +2544,7 @@
   {
     "id": 1783014519957,
     "nombre": "LINTERNA LLAVERO RECARGABLE",
-    "precio": 2160,
+    "precio": 2340,
     "foto": "https://i.postimg.cc/9fppDKS9/WK24.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2552,7 +2571,7 @@
   {
     "id": 1783014735755,
     "nombre": "LAMPARA DE ESCRITORIO PLEGABLE",
-    "precio": 10650,
+    "precio": 11183,
     "foto": "https://i.postimg.cc/X749CQf2/LUZ.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2588,7 +2607,7 @@
   {
     "id": 1783015262287,
     "nombre": "TESTER NOGA DIGITAL",
-    "precio": 6490,
+    "precio": 6815,
     "foto": "https://i.postimg.cc/25zt9QNB/MMM.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -2615,7 +2634,7 @@
   {
     "id": 1783026948323,
     "nombre": "ESTABILIZADOR C/ MICROFONO Y LUZ",
-    "precio": 17180,
+    "precio": 18039,
     "foto": "https://i.postimg.cc/vZbRC1JV/aa.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2642,7 +2661,7 @@
   {
     "id": 1783547644815,
     "nombre": "MOUSE LED NOGA CON CALBE",
-    "precio": 2500,
+    "precio": 2625,
     "foto": "https://i.postimg.cc/TPhF8Gr1/mous2.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2660,7 +2679,7 @@
   {
     "id": 1783547952241,
     "nombre": "CONTROL REMOTO TV - RM-014S",
-    "precio": 3900,
+    "precio": 4260,
     "foto": "https://i.postimg.cc/5N0wS016/aa.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2705,7 +2724,7 @@
   {
     "id": 1785370665157,
     "nombre": "AURICULAR BLUETOOTH PRO",
-    "precio": 6450,
+    "precio": 6773,
     "foto": "https://i.postimg.cc/XN2V2dGW/10255.webp",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -2714,7 +2733,7 @@
   {
     "id": 1785370712325,
     "nombre": "BALANZA DE BAÑO PERSONAJES",
-    "precio": 11200,
+    "precio": 12000,
     "foto": "https://i.postimg.cc/KzRSJMhY/BL-91056.jpg",
     "categoria": "BALANZAS",
     "suspendido": false,
@@ -2750,7 +2769,7 @@
   {
     "id": 1785370956966,
     "nombre": "MOUSE INALAMBRICO COLORES",
-    "precio": 5100,
+    "precio": 5355,
     "foto": "https://i.postimg.cc/3N5Svyyf/33150f64-bb65-438f-aec7-4217e058b17c.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -2759,7 +2778,7 @@
   {
     "id": 1785370995278,
     "nombre": "PORTA LAMPARA",
-    "precio": 1250,
+    "precio": 1338,
     "foto": "https://i.postimg.cc/JnrTXrWw/IMG-8084.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false,
@@ -2777,7 +2796,7 @@
   {
     "id": 1785371116774,
     "nombre": "BALANZA MELECH 180 KG",
-    "precio": 10500,
+    "precio": 11500,
     "foto": "https://i.postimg.cc/k4ZSQ2Lw/bd.jpg",
     "categoria": "BALANZAS",
     "suspendido": false,
@@ -2813,7 +2832,7 @@
   {
     "id": 1785371316622,
     "nombre": "LAMPARA DE ESCRITORIO ",
-    "precio": 8200,
+    "precio": 8610,
     "foto": "https://i.postimg.cc/DzNP2fnx/vv.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2822,7 +2841,7 @@
   {
     "id": 1785371365918,
     "nombre": "LINTERNA DE CAMPING + PANEL SOLAR ",
-    "precio": 7300,
+    "precio": 7665,
     "foto": "https://i.postimg.cc/zXdbmtJT/lljpg.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2840,7 +2859,7 @@
   {
     "id": 1785371494879,
     "nombre": "CUTTER CON REPUESTO",
-    "precio": 1370,
+    "precio": 1500,
     "foto": "https://i.postimg.cc/8k7PJpD0/cc.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -2894,7 +2913,7 @@
   {
     "id": 1785430692250,
     "nombre": "PISTOLA BURBUJERA UNICORNIO ",
-    "precio": 7650,
+    "precio": 8033,
     "foto": "https://i.postimg.cc/fW1XfvV1/333-25.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2903,7 +2922,7 @@
   {
     "id": 1785430873138,
     "nombre": "BATTLE CHESS MAGNETICO",
-    "precio": 9380,
+    "precio": 9849,
     "foto": "https://i.postimg.cc/HkYLwJ9P/NN.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2912,7 +2931,7 @@
   {
     "id": 1785430999150,
     "nombre": "JUEGO DE MESA VASOS APILABLES",
-    "precio": 12450,
+    "precio": 13160,
     "foto": "https://i.postimg.cc/Y9wZFF1p/MELECH-681.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2921,7 +2940,7 @@
   {
     "id": 1785431041038,
     "nombre": "JUEGO ROMPE MUROS LADRILLOS LOCOS",
-    "precio": 7450,
+    "precio": 7823,
     "foto": "https://i.postimg.cc/2jGMqV33/MELECH-682.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2930,7 +2949,7 @@
   {
     "id": 1785431107057,
     "nombre": "LIBRO PARA PINTAR",
-    "precio": 3600,
+    "precio": 3780,
     "foto": "https://i.postimg.cc/FRZWJBFh/905.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2939,7 +2958,7 @@
   {
     "id": 1785431216178,
     "nombre": "PELOTA DE BASKET BALL ",
-    "precio": 7650,
+    "precio": 8033,
     "foto": "https://i.postimg.cc/JhRjB4sw/BB-03.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2948,7 +2967,7 @@
   {
     "id": 1785431327155,
     "nombre": "SET DE PINTURAS X 208",
-    "precio": 16590,
+    "precio": 17420,
     "foto": "https://i.postimg.cc/ydkjkYGy/AL-202.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2966,7 +2985,7 @@
   {
     "id": 1785432716868,
     "nombre": "PELOTA VOLEY",
-    "precio": 6980,
+    "precio": 7329,
     "foto": "https://i.postimg.cc/FsWBF81X/ii.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -2993,7 +3012,7 @@
   {
     "id": 1785432959040,
     "nombre": "MICROFONO CORBATERO PARA CELULAR K9",
-    "precio": 6650,
+    "precio": 6983,
     "foto": "https://i.postimg.cc/MZhYswcQ/AV5237.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -3020,7 +3039,7 @@
   {
     "id": 1785606022816,
     "nombre": "PILAS AAA BLISTER RECARGABLE NOGA ",
-    "precio": 4760,
+    "precio": 4999,
     "foto": "https://i.postimg.cc/L6QV7Cm0/aaa.jpg",
     "categoria": "VARIOS",
     "suspendido": false,
@@ -3029,7 +3048,7 @@
   {
     "id": 1785850536401,
     "nombre": "LINTERNA MINERA FRONTAL 5 LUCES LED CARGA USB",
-    "precio": 3590,
+    "precio": 4200,
     "foto": "https://i.postimg.cc/vmtkXFjP/ll.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3047,7 +3066,7 @@
   {
     "id": 1785850724747,
     "nombre": "AURICULAR TIPO C C/MICROFONO",
-    "precio": 2240,
+    "precio": 2352,
     "foto": "https://i.postimg.cc/VLXRX92W/MELECH-720.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": true,
@@ -3065,7 +3084,7 @@
   {
     "id": 1786282703686,
     "nombre": "JUEGO DE PESCA ANIMALES MAGNETICO ENCASTRES ",
-    "precio": 7000,
+    "precio": 7350,
     "foto": "https://i.postimg.cc/hP0z18Db/rc.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -3110,7 +3129,7 @@
   {
     "id": 1787318154440,
     "nombre": "AURICULAR VINCHA INFANTIL PERSONAJES",
-    "precio": 11550,
+    "precio": 12128,
     "foto": "https://i.postimg.cc/xdKvzdBX/AH806.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false,
@@ -3128,7 +3147,7 @@
   {
     "id": 1787318529427,
     "nombre": "LINTERMA 7 LED RECARGABLE",
-    "precio": 5900,
+    "precio": 6195,
     "foto": "https://i.postimg.cc/wMsL9TXW/LY-825-A.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3146,7 +3165,7 @@
   {
     "id": 1787318877693,
     "nombre": "SOPORTE DE BICI  ACERO GANCHO ",
-    "precio": 5900,
+    "precio": 6195,
     "foto": "https://i.postimg.cc/90q8s2rw/NN.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3164,7 +3183,7 @@
   {
     "id": 1787319095076,
     "nombre": "LINTERNA FAROL CAMPING ",
-    "precio": 7799,
+    "precio": 8799,
     "foto": "https://i.postimg.cc/Hsk4Jdpj/SH-5800T.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3182,7 +3201,7 @@
   {
     "id": 1787319255353,
     "nombre": "LINTERNA RECARGABLE 1200MAH",
-    "precio": 6900,
+    "precio": 7245,
     "foto": "https://i.postimg.cc/tTR7rRvc/MELECH-277.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3272,7 +3291,7 @@
   {
     "id": 1787855565408,
     "nombre": "LINTERNA LED ZOOM LUZ LATERAL RECARGABLE",
-    "precio": 6450,
+    "precio": 6773,
     "foto": "https://i.postimg.cc/Y0yr44VF/ll.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3335,7 +3354,7 @@
   {
     "id": 1788462343370,
     "nombre": "CARGADOR TIME V8 2.1A",
-    "precio": 2189,
+    "precio": 2200,
     "foto": "https://i.postimg.cc/R0Zn8TjK/TMCC216.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3344,7 +3363,7 @@
   {
     "id": 1788462605936,
     "nombre": "KIT DE MOUSE Y TECLADO ",
-    "precio": 14140,
+    "precio": 16240,
     "foto": "https://i.postimg.cc/XJWt4pkd/TMU-001.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -3353,7 +3372,7 @@
   {
     "id": 1788462778719,
     "nombre": "PICADOR DE VERDURA 500ML",
-    "precio": 5530,
+    "precio": 5810,
     "foto": "https://i.postimg.cc/9Xn1BDqf/kk.jpg",
     "categoria": "COCINA",
     "suspendido": false,
@@ -3362,7 +3381,7 @@
   {
     "id": 1788463003325,
     "nombre": "MEDIA ESFERA CON BT/MP3-USB",
-    "precio": 16960,
+    "precio": 17808,
     "foto": "https://i.postimg.cc/jd6n13SV/DIC1010.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3434,7 +3453,7 @@
   {
     "id": 1788958554200,
     "nombre": "AURICULAR YC-27 BASS",
-    "precio": 1370,
+    "precio": 1507,
     "foto": "https://i.postimg.cc/qqLfZ6TM/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -3443,7 +3462,7 @@
   {
     "id": 1788958755566,
     "nombre": "AURICULAR D-21",
-    "precio": 1540,
+    "precio": 1694,
     "foto": "https://i.postimg.cc/hP6MRPPw/aa.webp",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -3452,7 +3471,7 @@
   {
     "id": 1788958873965,
     "nombre": "AURICULAR ROYALCELL 1005",
-    "precio": 1290,
+    "precio": 1419,
     "foto": "https://i.postimg.cc/nLHD667y/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": true,
@@ -3461,7 +3480,7 @@
   {
     "id": 1788958993076,
     "nombre": "AURICULAR ROYALCELL D-21",
-    "precio": 1560,
+    "precio": 1716,
     "foto": "https://i.postimg.cc/RCfwJQMH/aa.webp",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -3470,7 +3489,7 @@
   {
     "id": 1788959087190,
     "nombre": "AURICULAR ROYALCELL RE-10012 ",
-    "precio": 1570,
+    "precio": 1727,
     "foto": "https://i.postimg.cc/66dGpW01/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -3479,7 +3498,7 @@
   {
     "id": 1788959293309,
     "nombre": "AURICULAR U-19 ",
-    "precio": 915,
+    "precio": 1007,
     "foto": "https://i.postimg.cc/tJ9S2RRK/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -3488,7 +3507,7 @@
   {
     "id": 1788959536727,
     "nombre": "CARGADOR IBEK 4.8 TC 2 USB",
-    "precio": 5390,
+    "precio": 5660,
     "foto": "https://i.postimg.cc/bJ5LYz9t/aa.webp",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3497,7 +3516,7 @@
   {
     "id": 1788959629097,
     "nombre": "CARGADOR IBEK 5.1 TC",
-    "precio": 6094,
+    "precio": 6399,
     "foto": "https://i.postimg.cc/BvQdXnH5/aa.webp",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3506,7 +3525,7 @@
   {
     "id": 1788960570907,
     "nombre": "AURICULAR BLUETOOTH P9 PLUS DISEÑO",
-    "precio": 8550,
+    "precio": 8978,
     "foto": "https://i.postimg.cc/3NCsk4S9/aa.jpg",
     "categoria": "AURICULARES VINCHA",
     "suspendido": false,
@@ -3551,7 +3570,7 @@
   {
     "id": 1789779934301,
     "nombre": "SET HERRAMIENTAS X 4 C/MARTILLO",
-    "precio": 5950,
+    "precio": 6248,
     "foto": "https://i.postimg.cc/L8zWMhFY/aa.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3569,7 +3588,7 @@
   {
     "id": 1789780158927,
     "nombre": "LUZ DE EMERGENCIA 30 LED C/ENCHUFE",
-    "precio": 6000,
+    "precio": 6300,
     "foto": "https://i.postimg.cc/4y9D75q9/aa.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3596,7 +3615,7 @@
   {
     "id": 1789780505842,
     "nombre": "AURICULAR C/MICROFONO JACK 3.5MM BOLSITA",
-    "precio": 1530,
+    "precio": 1607,
     "foto": "https://i.postimg.cc/sg6TzWHk/aa.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -3605,7 +3624,7 @@
   {
     "id": 1789780810431,
     "nombre": "LUZ DE EMERGENCIA 60 LED C/ENCHUFE ",
-    "precio": 16100,
+    "precio": 16905,
     "foto": "https://i.postimg.cc/Kj0MTPMH/aa.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3614,9 +3633,9 @@
   {
     "id": 1789781077939,
     "nombre": "TENDER RETRACTIL 3.2M",
-    "precio": 13860,
+    "precio": 14860,
     "foto": "https://i.postimg.cc/1tJt793q/aa.jpg",
-    "categoria": "ORDEN Y LIMPIEZA",
+    "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1789781077939
   },
@@ -3632,16 +3651,16 @@
   {
     "id": 1789781413639,
     "nombre": "TENDER DE ROPA RETRACTIL 4.2M",
-    "precio": 15750,
+    "precio": 16750,
     "foto": "https://i.postimg.cc/T36KPNFp/aa.jpg",
-    "categoria": "ORDEN Y LIMPIEZA",
+    "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1789781413639
   },
   {
     "id": 1790609326175,
     "nombre": "AURICULAR BT M27",
-    "precio": 8370,
+    "precio": 8789,
     "foto": "https://i.postimg.cc/9QKr4bd3/m27.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -3650,7 +3669,7 @@
   {
     "id": 1790609462885,
     "nombre": "AURICULAR BT STEREO ",
-    "precio": 6800,
+    "precio": 7140,
     "foto": "https://i.postimg.cc/rpT2YtcD/aa.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -3659,7 +3678,7 @@
   {
     "id": 1790609533916,
     "nombre": "AURICULAR BT M19",
-    "precio": 7800,
+    "precio": 8190,
     "foto": "https://i.postimg.cc/nrjWLHps/m19.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -3704,7 +3723,7 @@
   {
     "id": 1790612976995,
     "nombre": "SET HERRAMIENTAS X 4 C/PINZA",
-    "precio": 7000,
+    "precio": 7350,
     "foto": "https://i.postimg.cc/NFwvH9M7/aa.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3713,7 +3732,7 @@
   {
     "id": 1791562318036,
     "nombre": "AURICULAR BLUETOOH TIME JS-25",
-    "precio": 10220,
+    "precio": 10731,
     "foto": "https://i.postimg.cc/pV1NMXkX/aa.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -3722,7 +3741,7 @@
   {
     "id": 1791562441426,
     "nombre": "AURICULAR BLUETOOTH TIME JS-370",
-    "precio": 12250,
+    "precio": 12863,
     "foto": "https://i.postimg.cc/ZR213wWH/aa0.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": false,
@@ -3731,7 +3750,7 @@
   {
     "id": 1791562645896,
     "nombre": "REFLECTOR MINI SOLAR BK-120",
-    "precio": 11900,
+    "precio": 12495,
     "foto": "https://i.postimg.cc/zGTXfRPQ/aa.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3740,7 +3759,7 @@
   {
     "id": 1791563416528,
     "nombre": "JOYSTICK DE PC NOGA",
-    "precio": 7980,
+    "precio": 8400,
     "foto": "https://i.postimg.cc/9M0DzQ9R/aa.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -3776,7 +3795,7 @@
   {
     "id": 1792092234826,
     "nombre": "SET HERRAMIENTAS  X 3 ",
-    "precio": 9100,
+    "precio": 9555,
     "foto": "https://i.postimg.cc/ydpR4zvX/as.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3821,7 +3840,7 @@
   {
     "id": 1792094772464,
     "nombre": "PISTOLA MASAJEADORA",
-    "precio": 16240,
+    "precio": 17240,
     "foto": "https://i.postimg.cc/wjmT9RQn/pp.jpg",
     "categoria": "VARIOS",
     "suspendido": false,
@@ -3830,7 +3849,7 @@
   {
     "id": 1792094875687,
     "nombre": "MANDOLINA PICADOR DE VERDURAS 16PCS",
-    "precio": 13650,
+    "precio": 14350,
     "foto": "https://i.postimg.cc/sfM2TLZC/pp.jpg",
     "categoria": "COCINA",
     "suspendido": false,
@@ -3866,7 +3885,7 @@
   {
     "id": 1792191480397,
     "nombre": "ENCHUFE INTELIGENTE WIFI",
-    "precio": 17920,
+    "precio": 18800,
     "foto": "https://i.postimg.cc/rF0fcVxT/a4jpg.jpg",
     "categoria": "ENCHUFES/EXTENSIONES",
     "suspendido": false,
@@ -3875,7 +3894,7 @@
   {
     "id": 1792192498757,
     "nombre": "SET JUEGO POKER",
-    "precio": 18200,
+    "precio": 19180,
     "foto": "https://i.postimg.cc/W1rjDPRQ/a14.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -3884,7 +3903,7 @@
   {
     "id": 1792192825472,
     "nombre": "ALARMA CON SENSOR P/VENTANA Y PUERTAS",
-    "precio": 2700,
+    "precio": 2800,
     "foto": "https://i.postimg.cc/jq7r3b2Y/a776.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -3974,7 +3993,7 @@
   {
     "id": 1793463460686,
     "nombre": "AURICULAR TIME BOLSA ",
-    "precio": 1300,
+    "precio": 1365,
     "foto": "https://i.postimg.cc/J0d68vz1/aa1.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
@@ -4001,7 +4020,7 @@
   {
     "id": 1793463740752,
     "nombre": "CUCHILLO CON LIMA HUIHANG",
-    "precio": 6790,
+    "precio": 7130,
     "foto": "https://i.postimg.cc/JnjHMk7J/aa4.jpg",
     "categoria": "COCINA",
     "suspendido": false,
@@ -4010,7 +4029,7 @@
   {
     "id": 1793463931854,
     "nombre": "PUNTERO LASER VERD EN BLISTER",
-    "precio": 5370,
+    "precio": 5630,
     "foto": "https://i.postimg.cc/pr7wCp8f/aa6.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -4031,7 +4050,7 @@
     "precio": 4480,
     "foto": "https://i.postimg.cc/HsdvG0W8/aa99.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1793464099645
   },
   {
@@ -4040,7 +4059,7 @@
     "precio": 2414,
     "foto": "https://i.postimg.cc/vHxTsnPm/ab1.webp",
     "categoria": "CABLES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1793464310443
   },
   {
@@ -4064,20 +4083,11 @@
   {
     "id": 1794515780231,
     "nombre": "AURICULAR TIPO C 15 PRO",
-    "precio": 3970,
+    "precio": 4169,
     "foto": "https://i.postimg.cc/130FFKn0/ER-2.jpg",
     "categoria": "AURICULARES C/CABLE",
     "suspendido": false,
     "fechaIngreso": 1794515780231
-  },
-  {
-    "id": 1794515853351,
-    "nombre": "SET CUCHILLA CON LIMA",
-    "precio": 6790,
-    "foto": "https://i.postimg.cc/gcwNZfYr/JP9020W.jpg",
-    "categoria": "COCINA",
-    "suspendido": false,
-    "fechaIngreso": 1794515853351
   },
   {
     "id": 1795136438980,
@@ -4109,7 +4119,7 @@
   {
     "id": 1795137260741,
     "nombre": "PIZARRA LED 20 X30 ACRILICA",
-    "precio": 8500,
+    "precio": 9270,
     "foto": "https://i.postimg.cc/JhTMdBrb/LED-83097.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -4118,7 +4128,7 @@
   {
     "id": 1795137417380,
     "nombre": "LAMPARA VELADOR 3 TONOS LED TACTIL",
-    "precio": 10500,
+    "precio": 11500,
     "foto": "https://i.postimg.cc/Xq9M3ZWb/KM-4383A.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
