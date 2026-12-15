@@ -514,7 +514,7 @@
     "precio": 1100,
     "foto": "https://i.postimg.cc/NMpkRX3J/FUNDA-SUMERGIBLE.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 130,
@@ -583,7 +583,7 @@
     "precio": 4435,
     "foto": "https://i.postimg.cc/BvpV1RYF/M-55.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 142,
@@ -721,7 +721,7 @@
     "precio": 22050,
     "foto": "https://i.postimg.cc/43Z9T7wt/LINTERNA-RECARGABLE.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1797031470639
   },
   {
@@ -1164,14 +1164,6 @@
     "categoria": "ACCESORIOS P/ BELLEZA",
     "suspendido": false,
     "fechaIngreso": 1779989083588
-  },
-  {
-    "id": 277,
-    "nombre": "BALANZA PERSONAL CUADRADA 180K",
-    "precio": 11830,
-    "foto": "https://i.postimg.cc/mk0Dm5d4/BALANZACUADRADA.jpg",
-    "categoria": "BALANZAS",
-    "suspendido": true
   },
   {
     "id": 279,
@@ -2065,7 +2057,7 @@
     "precio": 10217,
     "foto": "https://i.postimg.cc/VLtCC4z3/BB.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 1779320558616,
@@ -2124,7 +2116,7 @@
     "precio": 4116,
     "foto": "https://i.postimg.cc/fR0821Yd/mm.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1787858194234
   },
   {
@@ -2160,7 +2152,7 @@
     "precio": 27120,
     "foto": "https://i.postimg.cc/dVsZftTP/jt.jpg",
     "categoria": "TECNOLOGIA",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1779932617442
   },
   {
@@ -2344,15 +2336,6 @@
     "fechaIngreso": 1780769615099
   },
   {
-    "id": 1781216068771,
-    "nombre": "SET DESTORNILLADOR DE GOLPE CARAMELO X 6 ",
-    "precio": 9452,
-    "foto": "https://i.postimg.cc/XJpgqTgs/des.jpg",
-    "categoria": "HERRAMIENTAS",
-    "suspendido": true,
-    "fechaIngreso": 1781216068771
-  },
-  {
     "id": 1781216168448,
     "nombre": "SET DESTORNOLLADOR ROJO X 6 ",
     "precio": 6550,
@@ -2448,7 +2431,7 @@
     "precio": 9520,
     "foto": "https://i.postimg.cc/FKs6QjNz/aa.jpg",
     "categoria": "HOGAR",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1782334414579
   },
   {
@@ -2538,7 +2521,7 @@
     "precio": 9185,
     "foto": "https://i.postimg.cc/k4Tfpzvr/ZT.jpg",
     "categoria": "HOGAR",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1783014378214
   },
   {
@@ -3105,7 +3088,7 @@
     "precio": 15700,
     "foto": "https://i.postimg.cc/FR27QnB2/PE.jpg",
     "categoria": "COCINA",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1786283527828
   },
   {
@@ -3294,7 +3277,7 @@
     "precio": 6773,
     "foto": "https://i.postimg.cc/Y0yr44VF/ll.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1787855565408
   },
   {
@@ -3802,15 +3785,6 @@
     "fechaIngreso": 1792092234826
   },
   {
-    "id": 1792093748293,
-    "nombre": "MAQUINA REMOVEDORA DE PUNTOS NEGROS ",
-    "precio": 12000,
-    "foto": "https://i.postimg.cc/gcQxpsHX/aa.jpg",
-    "categoria": "ACCESORIOS P/ BELLEZA",
-    "suspendido": false,
-    "fechaIngreso": 1792093748293
-  },
-  {
     "id": 1792093856002,
     "nombre": "TORNO ELECTRICO MANICURA",
     "precio": 10700,
@@ -4313,5 +4287,23 @@
     "categoria": "COLITAS Y BROCHES",
     "suspendido": false,
     "fechaIngreso": 1797025357190
+  },
+  {
+    "id": 1797347380963,
+    "nombre": "AURICULAR TIME AU-11021",
+    "precio": 1700,
+    "foto": "https://i.postimg.cc/jj96hjzb/au11021.jpg",
+    "categoria": "AURICULARES C/CABLE",
+    "suspendido": false,
+    "fechaIngreso": 1797347380963
+  },
+  {
+    "id": 1797347424062,
+    "nombre": "CABLE LEGATUS TIPO-C 5A",
+    "precio": 1875,
+    "foto": "https://i.postimg.cc/VkKWdgvf/cl.jpg",
+    "categoria": "CABLES",
+    "suspendido": false,
+    "fechaIngreso": 1797347424063
   }
 ]
