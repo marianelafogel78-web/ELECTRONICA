@@ -4187,5 +4187,68 @@
     "categoria": "TECNOLOGIA",
     "suspendido": false,
     "fechaIngreso": 1798036203613
+  },
+  {
+    "id": 1798074589934,
+    "nombre": "CABLE TYPO C 240W 6A ",
+    "precio": 1490,
+    "foto": "https://i.postimg.cc/sDT65gy1/c240w.jpg",
+    "categoria": "CABLES",
+    "suspendido": false,
+    "fechaIngreso": 1798074589934
+  },
+  {
+    "id": 1798074840794,
+    "nombre": "CABLE USB IPH ZOMBIE JKX-004",
+    "precio": 1890,
+    "foto": "https://i.postimg.cc/3rnCcf6R/a004.jpg",
+    "categoria": "CABLES",
+    "suspendido": false,
+    "fechaIngreso": 1798074840794
+  },
+  {
+    "id": 1798074939465,
+    "nombre": "CABLE USB IPH ZOMBIE 3.1A  JKX-009",
+    "precio": 1500,
+    "foto": "https://i.postimg.cc/Qd57hf6p/a609.jpg",
+    "categoria": "CABLES",
+    "suspendido": false,
+    "fechaIngreso": 1798074939465
+  },
+  {
+    "id": 1798075127288,
+    "nombre": "CABLE TIPO C A IPH 25W ZOMBIE JKX-008",
+    "precio": 2280,
+    "foto": "https://i.postimg.cc/SRBKPhbd/image-fa4ff057.jpg",
+    "categoria": "CABLES",
+    "suspendido": false,
+    "fechaIngreso": 1798075127288
+  },
+  {
+    "id": 1798075273223,
+    "nombre": "AURICULAR VINCHA JBL TUNE 703",
+    "precio": 22650,
+    "foto": "https://i.postimg.cc/43WxgtTm/au.jpg",
+    "categoria": "AURICULARES VINCHA",
+    "suspendido": false,
+    "fechaIngreso": 1798075273223
+  },
+  {
+    "id": 1798075373094,
+    "nombre": "AURICULAR VINCHA JBL TUNE 520",
+    "precio": 22650,
+    "foto": "https://i.postimg.cc/RVx6G7CB/au520.jpg",
+    "categoria": "AURICULARES VINCHA",
+    "suspendido": false,
+    "fechaIngreso": 1798075373094
+  },
+  {
+    "id": 1798075480350,
+    "nombre": "AURICULAR VINCHA JBL TUNE 760",
+    "precio": 22650,
+    "foto": "https://i.postimg.cc/L5KXCSp7/au720.jpg",
+    "categoria": "AURICULARES VINCHA",
+    "suspendido": false,
+    "fechaIngreso": 1798075480350
   }
 ]
