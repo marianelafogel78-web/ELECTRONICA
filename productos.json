@@ -375,7 +375,7 @@
     "precio": 10500,
     "foto": "https://i.postimg.cc/6QPn43hv/AU-12006.jpg",
     "categoria": "AURICULARES VINCHA",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1798033451178
   },
   {
@@ -410,7 +410,7 @@
     "precio": 11400,
     "foto": "https://i.postimg.cc/qM00tvwj/ESP-91013.jpg",
     "categoria": "ACCESORIOS P/ BELLEZA",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1779989257275
   },
   {
@@ -666,7 +666,7 @@
     "precio": 2450,
     "foto": "https://i.postimg.cc/QdCp8wLC/TMFOC9751.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1797031936154
   },
   {
@@ -1361,15 +1361,6 @@
     "foto": "https://i.postimg.cc/zXDtHpvB/CABLE.jpg",
     "categoria": "CABLES",
     "suspendido": false
-  },
-  {
-    "id": 325,
-    "nombre": "CARGADOR MICRO 5.0A 2USB C.RAPIDA LEGATUS",
-    "precio": 4950,
-    "foto": "https://i.postimg.cc/PqX8JR4M/Captura-de-pantalla-2026-01-31-143511.png",
-    "categoria": "CARGADORES",
-    "suspendido": false,
-    "fechaIngreso": 1795136758543
   },
   {
     "id": 327,
@@ -2736,7 +2727,7 @@
     "precio": 7665,
     "foto": "https://i.postimg.cc/zXdbmtJT/lljpg.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1785371365918
   },
   {
